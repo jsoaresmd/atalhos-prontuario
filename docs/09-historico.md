@@ -14,7 +14,8 @@
 | 1.3.x | Editor em blocos, menus com rótulo, caixas de descrição; 1.3.2 corrigiu duplicação com duas cópias |
 | 1.4.0 | Campo vazio some; botão reset; 78 atalhos (37 + 41 receitas). Primeira publicada e aprovada na loja |
 | 1.5.0 | Biblioteca embutida de 263 receitas fora do limite da conta |
-| 1.5.1 | Quantidade para 2 meses em uso contínuo e psicotrópicos (exceto Notificação A). Código passa a viver no GitHub (jsoaresmd/atalhos-prontuario) |
+| 1.5.1 | Quantidade para 2 meses em uso contínuo e psicotrópicos (exceto Notificação A). Código passa a viver no GitHub (jsoaresmd/atalhos-prontuario). Publicada na loja como **não listada** |
+| 1.5.2 | Suporte ao Google Docs (editor em canvas): apaga o atalho com Backspace simulado e insere como colagem |
 
 ## Pedidos de conteúdo já atendidos
 - /oto com escolha por orelha (normal, cerume impactado, alterada com descrição, sem resposta).

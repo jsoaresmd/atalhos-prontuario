@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Atalhos de Prontuário",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Digite um atalho (ex.: /ar) e ele vira o texto pronto. Formulários com campos e menus. Feito para prontuário médico.",
   "permissions": [
     "storage"

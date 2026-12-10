@@ -37,6 +37,7 @@
 | Texto duplicado/truncado com duas cópias instaladas | Dono por página (`data-atalhos-owner` = runtime.id) e evento tratado uma vez só (`data-atalhos-ev`) |
 | `/ret` era prefixo de `/retpsi` | Atalho que é prefixo de outro só expande após espaço; nomes sem prefixo comum |
 | Formulário preso aberto | Checagem `isConnected` no estado do modal |
+| Google Docs desenha o texto em canvas; teclas vão para iframe escondido `.docs-texteventtarget-iframe` (1.5.2) | `isDocsDoc` detecta esse iframe; atalho lido só do buffer de teclas; apaga com `keydown` Backspace simulado (keyCode 8), insere com evento `paste` (DataTransfer text/plain), posiciona o cursor com ArrowLeft (keyCode 37). Foco devolvido ao elemento que recebeu a tecla. `onKeyDown` ignora eventos não confiáveis (`!e.isTrusted`) |
 - O formulário abre em `window.top`.
 - Badge de diagnóstico: id `atalhos-prontuario-diag`, some quando o diagnóstico é desligado. Não usar com pacientes reais.
 

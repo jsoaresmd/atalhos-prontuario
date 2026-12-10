@@ -6,18 +6,19 @@ _Atualizado em 10/12/2026._
 | Item | Valor |
 |---|---|
 | Nome | Atalhos de Prontuário |
-| Versão atual do código | **1.5.1** |
-| Última versão aprovada na loja | 1.4.0 (1.5.0/1.5.1 enviadas ou a enviar) |
+| Versão atual do código | **1.5.2** |
+| Última versão publicada na loja | 1.5.1 (1.5.2 a enviar) |
 | ID na Chrome Web Store | `olcakfhadkonifboppoibagfjfnepibl` |
 | Conferir versão instalada | `chrome-extension://olcakfhadkonifboppoibagfjfnepibl/manifest.json` |
-| Visibilidade | Privada, testadores de confiança (contas do Jairo) |
+| Visibilidade | **Não listada** (não aparece na busca da loja; instala quem tiver o link) |
 | Política de privacidade | https://drjairosoares.com.br/politica-de-privacidade-atalhos-de-prontuario/ |
 | Contato do desenvolvedor | jairoandrems@gmail.com |
 | Código-fonte | https://github.com/jsoaresmd/atalhos-prontuario |
-| Onde é usada | IPM (prontuário web da UBSF, com iframes e editor rico) e qualquer site; testada também no Google Keep |
+| Onde é usada | IPM (prontuário web da UBSF, com iframes e editor rico), iClinic (prescrição em texto livre), Google Keep e qualquer site; Google Docs a partir da 1.5.2 |
 
 ## O que já funciona
 - Expansão de atalhos em textarea, input, contenteditable, iframes (inclusive reescritos com document.write) e editores em design mode (IPM).
+- Google Docs (1.5.2): modo próprio para o editor em canvas. Testado em imitação; **falta confirmar no Docs real**.
 - Formulários: caixa de texto, parágrafo, menu (simples e múltiplo, com rótulo → texto e "pede descrição"), liga/desliga, data, cursor, nota.
 - Campo vazio some do texto, junto com o texto antes/depois.
 - Tela de gerenciamento: 3 colunas, pastas com emoji, busca (Ctrl+K), editor em blocos (chips), modo código, prévia ("Como vai aparecer" / "Texto final"), diálogos visuais para cada tipo de campo, botão "❓ Como criar".
@@ -31,15 +32,15 @@ _Atualizado em 10/12/2026._
 - Após "Apagar tudo e recarregar padrão", os 4 pediátricos somem e precisam ser reimportados (arquivo atalhos-psiquiatria-crianca.json) até entrarem em defaults.js.
 
 ## Pendências
-1. Enviar o zip 1.5.1 à loja (se a 1.5.0 estiver em análise, cancelar e enviar a 1.5.1).
+1. Enviar o zip 1.5.2 à loja e testar no Google Docs real (atalho simples, atalho com formulário, cancelar com Esc).
 2. Jairo conferir as planilhas de receitas (conferencia-receitas-novas.csv, 222 linhas; receitas-2-meses-alteracoes.csv) e mandar correções.
 3. Conferir na Portaria 344 vigente as notas de receituário (C1, B1, A3) de cada controlado.
 4. Colocar os 4 atalhos pediátricos em defaults.js.
 
 ## Ideias oferecidas, ainda não feitas
 - Calculadora de dose por peso para pediatria (precisa de fórmula no motor e de tabela validada pelo Jairo).
-- Aviso de primeiro uso e renomear o botão de carregar padrão, pensando em colegas.
-- Compartilhar com colegas (hoje: adicionar o e-mail deles como testadores; eles veem o botão de carregar padrão e recebem os atalhos padrão e a biblioteca, não os atalhos pessoais).
+- Aviso de primeiro uso e renomear o botão de carregar padrão, pensando em colegas (mais importante agora que a extensão está não listada).
+- Compartilhar com colegas: basta mandar o link da loja (não precisa mais cadastrar testadores). Eles recebem os atalhos padrão e a biblioteca, não os atalhos pessoais.
 - Regras de modelos e "âncoras de renovação" no projeto Direito Médico (regras-blindagem.md).
 
 ## Onde está cada coisa (repositório GitHub)
