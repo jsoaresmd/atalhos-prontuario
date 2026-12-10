@@ -1,0 +1,7 @@
+*.zip
+*.bak
+__pycache__/
+test/*.png
+test/shots/
+.DS_Store
+dist/

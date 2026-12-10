@@ -1,0 +1,10 @@
+<html><body>
+<iframe id="fr" style="width:900px;height:400px"></iframe>
+<script>
+setTimeout(()=>{
+  const d=document.getElementById('fr').contentDocument; d.open();
+  d.write("<html><body><select id='sel'><option>a</option><option>b</option></select><iframe id='ed' style='width:800px;height:200px'></iframe><script>const f=document.getElementById('ed'); f.contentDocument.designMode='on'; f.contentDocument.body.innerHTML='<p>Texto inicial </p>'; f.contentWindow.addEventListener('blur', ()=>{ const b=f.contentDocument.body; b.innerHTML=b.innerHTML; });<\/script></body></html>");
+  d.close();
+}, 800);
+</script>
+</body></html>

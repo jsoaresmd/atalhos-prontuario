@@ -1,0 +1,289 @@
+[
+  {
+    "shortcut": "/rxdipi",
+    "title": "Receita – Dipirona",
+    "text": "Dipirona{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=500 mg, comprimido; 1 g, comprimido; 500 mg/mL, solução oral (gotas)}{formtext: name=Quantidade; default=20 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 6 em 6 horas; de 4 em 4 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Usar em caso de dor ou febre. Não exceder 4 doses ao dia.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxpara",
+    "title": "Receita – Paracetamol",
+    "text": "Paracetamol{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=750 mg, comprimido; 500 mg, comprimido; 200 mg/mL, solução oral (gotas)}{formtext: name=Quantidade; default=20 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 6 em 6 horas; de 4 em 4 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Usar em caso de dor ou febre. Não exceder 4 g ao dia.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxibu",
+    "title": "Receita – Ibuprofeno",
+    "text": "Ibuprofeno{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=400 mg, comprimido; 600 mg, comprimido; 50 mg/mL, suspensão oral (gotas)}{formtext: name=Quantidade; default=15 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 8 em 8 horas; de 4 em 4 horas; de 6 em 6 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 5 dias; por 3 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}. Tomar após as refeições.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxbusco",
+    "title": "Receita – Butilbrometo de escopolamina",
+    "text": "Butilbrometo de escopolamina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=10 mg, comprimido; 10 mg + dipirona 250 mg, comprimido}{formtext: name=Quantidade; default=20 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 8 em 8 horas; de 4 em 4 horas; de 6 em 6 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Usar em caso de cólica.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxamox",
+    "title": "Receita – Amoxicilina",
+    "text": "Amoxicilina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=500 mg, cápsula; 875 mg, comprimido; 250 mg/5 mL, suspensão oral; 500 mg/5 mL, suspensão oral}{formtext: name=Quantidade; default=21 cápsulas; before= ———— }\n{formtext: name=Dose; default=Tomar 1 cápsula}, via oral, {formmenu: name=Frequência; default=de 8 em 8 horas; de 4 em 4 horas; de 6 em 6 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 7 dias; por 3 dias; por 5 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxclav",
+    "title": "Receita – Amoxicilina + clavulanato de potássio",
+    "text": "Amoxicilina + clavulanato de potássio{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=875 mg + 125 mg, comprimido; 500 mg + 125 mg, comprimido; 250 mg + 62,5 mg/5 mL, suspensão oral}{formtext: name=Quantidade; default=14 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 12 em 12 horas; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 7 dias; por 3 dias; por 5 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}. Tomar no início das refeições.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxazi",
+    "title": "Receita – Azitromicina",
+    "text": "Azitromicina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=500 mg, comprimido; 200 mg/5 mL, suspensão oral}{formtext: name=Quantidade; default=3 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxcefa",
+    "title": "Receita – Cefalexina",
+    "text": "Cefalexina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=500 mg, cápsula; 250 mg/5 mL, suspensão oral}{formtext: name=Quantidade; default=28 cápsulas; before= ———— }\n{formtext: name=Dose; default=Tomar 1 cápsula}, via oral, {formmenu: name=Frequência; default=de 6 em 6 horas; de 4 em 4 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 7 dias; por 3 dias; por 5 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxnitro",
+    "title": "Receita – Nitrofurantoína",
+    "text": "Nitrofurantoína{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=100 mg, cápsula}{formtext: name=Quantidade; default=20 cápsulas; before= ———— }\n{formtext: name=Dose; default=Tomar 1 cápsula}, via oral, {formmenu: name=Frequência; default=de 6 em 6 horas; de 4 em 4 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 5 dias; por 3 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}. Tomar com alimento.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxfosfo",
+    "title": "Receita – Fosfomicina trometamol",
+    "text": "Fosfomicina trometamol{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=3 g, granulado (envelope)}{formtext: name=Quantidade; default=1 envelope; before= ———— }\n{formtext: name=Dose; default=Dissolver 1 envelope em meio copo de água e tomar}, via oral, {formmenu: name=Frequência; default=em dose única; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite}. Tomar à noite, com a bexiga vazia.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxsmx",
+    "title": "Receita – Sulfametoxazol + trimetoprima",
+    "text": "Sulfametoxazol + trimetoprima{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=800 mg + 160 mg, comprimido; 400 mg + 80 mg, comprimido; 200 mg + 40 mg/5 mL, suspensão oral}{formtext: name=Quantidade; default=6 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 12 em 12 horas; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxcipro",
+    "title": "Receita – Ciprofloxacino",
+    "text": "Ciprofloxacino{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=500 mg, comprimido}{formtext: name=Quantidade; default=14 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 12 em 12 horas; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 7 dias; por 3 dias; por 5 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxmetro",
+    "title": "Receita – Metronidazol",
+    "text": "Metronidazol{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=250 mg, comprimido; 400 mg, comprimido; 100 mg/g, gel vaginal}{formtext: name=Quantidade; default=28 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 2 comprimidos (500 mg)}, via oral, {formmenu: name=Frequência; default=de 12 em 12 horas; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 7 dias; por 3 dias; por 5 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}. Não ingerir bebida alcoólica durante o tratamento e até 48 horas após.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxfluco",
+    "title": "Receita – Fluconazol",
+    "text": "Fluconazol{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=150 mg, cápsula}{formtext: name=Quantidade; default=1 cápsula; before= ———— }\n{formtext: name=Dose; default=Tomar 1 cápsula}, via oral, {formmenu: name=Frequência; default=em dose única; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxalben",
+    "title": "Receita – Albendazol",
+    "text": "Albendazol{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=400 mg, comprimido; 40 mg/mL, suspensão oral}{formtext: name=Quantidade; default=1 comprimido; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=em dose única; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite}. Repetir em 14 dias, se indicado.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxivermec",
+    "title": "Receita – Ivermectina (por peso)",
+    "folder": "Receitas",
+    "icon": "💊",
+    "text": "Ivermectina 6 mg, comprimido{formtext: name=Quantidade; default=2 comprimidos; before= ———— }\nTomar {formmenu: name=Dose por peso (bula); default=2 comprimidos (51 a 65 kg); ½ comprimido (15 a 24 kg); 1 comprimido (25 a 35 kg); 1 e ½ comprimido (36 a 50 kg); 2 e ½ comprimidos (66 a 79 kg); 200 mcg/kg (80 kg ou mais)}, via oral, em dose única, com água. {formtoggle: name=Repetir; default=no}Repetir a dose em {formtext: name=Repetir em; default=7 dias}.{endformtoggle}"
+  },
+  {
+    "shortcut": "/rxlosar",
+    "title": "Receita – Losartana potássica",
+    "text": "Losartana potássica{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=50 mg, comprimido; 25 mg, comprimido; 100 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxenal",
+    "title": "Receita – Enalapril",
+    "text": "Enalapril{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=10 mg, comprimido; 5 mg, comprimido; 20 mg, comprimido}{formtext: name=Quantidade; default=60 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 12 em 12 horas; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxanlo",
+    "title": "Receita – Anlodipino",
+    "text": "Anlodipino{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=5 mg, comprimido; 10 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxhctz",
+    "title": "Receita – Hidroclorotiazida",
+    "text": "Hidroclorotiazida{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=25 mg, comprimido; 50 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia, pela manhã; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxmetf",
+    "title": "Receita – Metformina",
+    "text": "Metformina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=850 mg, comprimido; 500 mg, comprimido; 500 mg, comprimido de liberação prolongada (XR)}{formtext: name=Quantidade; default=60 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 12 em 12 horas; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}. Tomar após o café da manhã e após o jantar.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxglib",
+    "title": "Receita – Glibenclamida",
+    "text": "Glibenclamida{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=5 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido antes do café da manhã}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxsinva",
+    "title": "Receita – Sinvastatina",
+    "text": "Sinvastatina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=20 mg, comprimido; 10 mg, comprimido; 40 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia, à noite; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxator",
+    "title": "Receita – Atorvastatina",
+    "text": "Atorvastatina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=20 mg, comprimido; 10 mg, comprimido; 40 mg, comprimido; 80 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxaas",
+    "title": "Receita – Ácido acetilsalicílico",
+    "text": "Ácido acetilsalicílico{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=100 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido após o almoço}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxlevo",
+    "title": "Receita – Levotiroxina sódica",
+    "text": "Levotiroxina sódica{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=50 mcg, comprimido; 25 mcg, comprimido; 75 mcg, comprimido; 88 mcg, comprimido; 100 mcg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido em jejum, 30 minutos antes do café da manhã}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxomep",
+    "title": "Receita – Omeprazol",
+    "text": "Omeprazol{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=20 mg, cápsula; 40 mg, cápsula}{formtext: name=Quantidade; default=14 cápsulas; before= ———— }\n{formtext: name=Dose; default=Tomar 1 cápsula em jejum, 30 minutos antes do café da manhã}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 14 dias; por 3 dias; por 5 dias; por 7 dias; por 10 dias; uso contínuo; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxlora",
+    "title": "Receita – Loratadina",
+    "text": "Loratadina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=10 mg, comprimido; 1 mg/mL, xarope}{formtext: name=Quantidade; default=7 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 7 dias; por 3 dias; por 5 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxdexclor",
+    "title": "Receita – Dexclorfeniramina",
+    "text": "Dexclorfeniramina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=2 mg, comprimido; 0,4 mg/mL, solução oral}{formtext: name=Quantidade; default=20 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 8 em 8 horas; de 4 em 4 horas; de 6 em 6 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Usar em caso de coceira. Pode causar sonolência.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxpred",
+    "title": "Receita – Prednisona",
+    "text": "Prednisona{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=20 mg, comprimido; 5 mg, comprimido}{formtext: name=Quantidade; default=10 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 2 comprimidos (40 mg)}, via oral, {formmenu: name=Frequência; default=1 vez ao dia, pela manhã; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 5 dias; por 3 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}. Tomar após o café da manhã.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxondan",
+    "title": "Receita – Ondansetrona",
+    "text": "Ondansetrona{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=4 mg, comprimido orodispersível; 8 mg, comprimido orodispersível}{formtext: name=Quantidade; default=10 comprimidos; before= ———— }\n{formtext: name=Dose; default=Dissolver 1 comprimido na boca}, via oral, {formmenu: name=Frequência; default=de 8 em 8 horas; de 4 em 4 horas; de 6 em 6 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Usar em caso de náusea ou vômito.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxmetoclo",
+    "title": "Receita – Metoclopramida",
+    "text": "Metoclopramida{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=10 mg, comprimido; 4 mg/mL, solução oral (gotas)}{formtext: name=Quantidade; default=10 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=de 8 em 8 horas; de 4 em 4 horas; de 6 em 6 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Usar em caso de náusea ou vômito, 30 minutos antes das refeições.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxsalbu",
+    "title": "Receita – Salbutamol",
+    "text": "Salbutamol{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=100 mcg/dose, aerossol oral}{formtext: name=Quantidade; default=1 frasco; before= ———— }\n{formtext: name=Dose; default=Inalar 2 a 4 jatos com espaçador}, via inalatória, {formmenu: name=Frequência; default=de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Usar em caso de falta de ar ou chiado.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxbeclo",
+    "title": "Receita – Beclometasona",
+    "text": "Beclometasona{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=250 mcg/dose, aerossol oral; 50 mcg/dose, aerossol oral; 200 mcg/dose, aerossol oral}{formtext: name=Quantidade; default=1 frasco; before= ———— }\n{formtext: name=Dose; default=Inalar 1 jato com espaçador}, via inalatória, {formmenu: name=Frequência; default=de 12 em 12 horas; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}. Enxaguar a boca após o uso.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxsro",
+    "title": "Receita – Sais para reidratação oral",
+    "text": "Sais para reidratação oral{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=envelope (pó para 1 litro)}{formtext: name=Quantidade; default=4 envelopes; before= ———— }\n{formtext: name=Dose; default=Dissolver 1 envelope em 1 litro de água filtrada ou fervida e tomar aos poucos}, via oral, {formmenu: name=Frequência; default=após cada evacuação líquida; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=se necessário; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo}. Preparar nova solução a cada 24 horas.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxferro",
+    "title": "Receita – Sulfato ferroso",
+    "text": "Sulfato ferroso{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=40 mg de ferro elementar, comprimido; 25 mg/mL de ferro elementar, solução oral (gotas)}{formtext: name=Quantidade; default=90 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido 30 minutos antes do almoço}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 3 meses; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}. Pode escurecer as fezes.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxfolico",
+    "title": "Receita – Ácido fólico",
+    "text": "Ácido fólico{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=5 mg, comprimido; 0,4 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxsertra",
+    "title": "Receita – Sertralina",
+    "text": "Sertralina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=50 mg, comprimido; 25 mg, comprimido; 100 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia, pela manhã; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxfluox",
+    "title": "Receita – Fluoxetina",
+    "text": "Fluoxetina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=20 mg, cápsula; 20 mg/mL, solução oral (gotas)}{formtext: name=Quantidade; default=30 cápsulas; before= ———— }\n{formtext: name=Dose; default=Tomar 1 cápsula}, via oral, {formmenu: name=Frequência; default=1 vez ao dia, pela manhã; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxamitrip",
+    "title": "Receita – Amitriptilina",
+    "text": "Amitriptilina{formtext: name=Nome comercial (opcional); before= (; after=)} {formmenu: name=Apresentação; default=25 mg, comprimido; 10 mg, comprimido; 75 mg, comprimido}{formtext: name=Quantidade; default=30 comprimidos; before= ———— }\n{formtext: name=Dose; default=Tomar 1 comprimido}, via oral, {formmenu: name=Frequência; default=1 vez ao dia, à noite; de 4 em 4 horas; de 6 em 6 horas; de 8 em 8 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; em dose única}, {formmenu: name=Duração; default=uso contínuo; por 3 dias; por 5 dias; por 7 dias; por 10 dias; por 14 dias; se necessário}.",
+    "folder": "Receitas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/rxlivre",
+    "title": "Receita – livre (qualquer medicamento)",
+    "folder": "Receitas",
+    "icon": "📝",
+    "text": "{formtext: name=Medicamento (nome genérico)}{formtext: name=Concentração; before= }{formmenu: name=Forma; default=comprimido; cápsula; comprimido orodispersível; solução oral (gotas); suspensão oral; xarope; aerossol oral; creme; pomada; gel; solução nasal; colírio; before=, }{formtext: name=Quantidade; before= ———— }\n{formmenu: name=Ação; default=Tomar; Pingar; Inalar; Aplicar; Dissolver na boca} {formtext: name=Dose (ex.: 1 comprimido, 20 gotas)}, {formmenu: name=Via; default=via oral; via inalatória; uso tópico; via nasal; via ocular; via vaginal}, {formmenu: name=Frequência; default=de 8 em 8 horas; de 4 em 4 horas; de 6 em 6 horas; de 12 em 12 horas; 1 vez ao dia; 1 vez ao dia, pela manhã; 1 vez ao dia, à noite; em dose única}, {formmenu: name=Duração; default=por 7 dias; por 3 dias; por 5 dias; por 10 dias; por 14 dias; uso contínuo; se necessário}.{formtext: name=Observação; before= }"
+  }
+]

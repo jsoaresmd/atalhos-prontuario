@@ -1,0 +1,30 @@
+[
+  {
+    "shortcut": "/pedpsi",
+    "title": "Anamnese retorno psiquiátrico – criança",
+    "folder": "Psiquiatria",
+    "icon": "🧸",
+    "text": "Criança/adolescente em acompanhamento regular neste serviço por {formtext: name=Quadro; default=transtorno mental} em uso de psicofármacos, acompanhada por {formtext: name=Acompanhante (vínculo); default=responsável}. Segundo relato do responsável, mantém estabilidade dos sintomas, com sono, apetite e rotina preservados, sem prejuízo escolar novo. Boa adesão, com administração supervisionada pelo responsável. Nega efeitos adversos. Questionados ativamente, negam ideação suicida, autolesão e auto/heteroagressividade."
+  },
+  {
+    "shortcut": "/pedeem",
+    "title": "Estado mental – criança",
+    "folder": "Psiquiatria",
+    "icon": "💭",
+    "text": "EEM: criança em bom estado geral, colaborativa, interage com o examinador e com o acompanhante, contato visual adequado, humor eutímico, afeto congruente, linguagem adequada para a idade, pensamento organizado, sem alterações de sensopercepção, atividade motora adequada."
+  },
+  {
+    "shortcut": "/pedcdpsi",
+    "title": "Conduta psiquiátrica – criança",
+    "folder": "Psiquiatria",
+    "icon": "📋",
+    "text": "CD: Decisão compartilhada com o responsável e a criança de manter esquema atual. Orientado o responsável a administrar e supervisionar a medicação, não alterar dose nem suspender por conta própria e guardar os remédios fora do alcance de crianças. Explicados os sinais de alarme (pensamentos de morte, autolesão, agitação intensa, sonolência excessiva ou mudança brusca de comportamento); se surgirem, procurar UPA/SAMU 192, CAPSi ou CVV 188. Retorno conforme agendamento ou antes, se necessário. Responsável compreende as orientações."
+  },
+  {
+    "shortcut": "/pedrenova",
+    "title": "Retorno psiquiátrico – criança (formulário)",
+    "folder": "Psiquiatria",
+    "icon": "🧸",
+    "text": "Retorno de criança/adolescente para renovação de tratamento{formtext: name=Quadro; before= de }{formtext: name=Idade; before=, ; after= anos}. Acompanhante: {formtext: name=Acompanhante (vínculo); default=mãe}.{formparagraph: name=Fala do responsável (o que mudou); before= Responsável relata: \"; after=\".}{formparagraph: name=Fala da criança; before= A criança relata: \"; after=\".}\n{formmenu: name=Escola; default=—; rendimento estável; melhora do rendimento; queda do rendimento; queixas de comportamento; before=Escola: ; after=. }{formmenu: name=Sono; default=—; preservado; alterado; before=Sono ; after=. }{formmenu: name=Apetite; default=—; preservado; reduzido; aumentado; before=Apetite ; after=. }{formmenu: name=Socialização; default=—; preservada; prejudicada; before=Socialização ; after=. }{formtext: name=Telas (horas/dia); before=Telas: ; after= h/dia. }\n{formmenu: name=Adesão; default=—; regular, supervisionada pelo responsável; irregular; before=Adesão ; after=. }{formmenu: name=Efeitos adversos; default=—; nega; relata; before=Efeitos adversos: ; after=. }{formparagraph: name=Quais efeitos adversos; before=Quais: ; after=. }\n{formmenu: name=Ideação/autolesão; default=—; nega; relata; before=Questionados ativamente sobre ideação suicida, autolesão e auto/heteroagressividade: ; after=. }{formmenu: name=Conversa a sós (adolescente); default=—; realizada; não realizada; before=Conversa a sós com o adolescente: ; after=. }{formmenu: name=Substâncias (adolescente); default=—; nega; relata; before=Álcool/substâncias: ; after=.}\n{formtext: name=Peso; before=Peso ; after= kg}{formtext: name=Estatura; before= | Estatura ; after= cm}{formtext: name=PA; before= | PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}\n{formparagraph: name=Medicações; before=Medicações em uso: }\n{formtext: name=EEM; default=colaborativa, interage com o examinador, humor eutímico, afeto congruente, linguagem adequada para a idade, pensamento organizado, sem alterações de sensopercepção; before=EEM: }\n{formtext: name=HD; before=HD: }\nCD: Em decisão compartilhada com o responsável, {formmenu: name=Conduta; default=mantido esquema atual; ajustado esquema (ver medicações)}.{formtext: name=Orientação específica desta consulta; before= ; after=.} Orientado o responsável a supervisionar a medicação, não alterar dose por conta própria e guardar os remédios fora do alcance. Sinais de alarme explicados (pensamentos de morte, autolesão, agitação intensa, sonolência excessiva); se surgirem, procurar UPA/SAMU 192, CAPSi ou CVV 188. Retorno {formtext: name=Retorno; default=conforme agendamento} ou antes, se necessário. Responsável compreende as orientações."
+  }
+]

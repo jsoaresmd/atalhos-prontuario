@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atalhos de Prontuário</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm6 1.5V9h4.5L13 4.5ZM8 12.5h3v-3h2v3h3v2h-3v3h-2v-3H8v-2Z"/></svg>
+    </div>
+    <div>
+      <div class="name">Atalhos de Prontuário</div>
+      <div class="tag" id="count">—</div>
+    </div>
+  </div>
+  <label class="search">
+    <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.7 10.7l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg>
+    <input id="q" type="search" placeholder="Buscar atalho, título ou texto…  (Ctrl+K)">
+  </label>
+  <div class="actions">
+    <button class="btn primary" id="new"><span class="plus">+</span> Novo atalho</button>
+    <div class="menu-wrap">
+      <button class="btn icon" id="more" title="Mais opções" aria-haspopup="true">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z"/></svg>
+      </button>
+      <div class="menu" id="menu" hidden>
+        <button data-act="export">⬇️ Exportar backup</button>
+        <button data-act="import">⬆️ Importar backup</button>
+        <button data-act="seed">📦 Carregar atalhos padrão</button>
+        <button data-act="reset">🔄 Apagar tudo e recarregar padrão</button>
+        <button data-act="unhide">👁️ Mostrar atalhos escondidos da biblioteca</button>
+        <hr>
+        <label class="switch-row"><span>🩻 Modo diagnóstico</span><input type="checkbox" id="debug"><i class="sw"></i></label>
+      </div>
+    </div>
+    <input type="file" id="file" accept=".json,application/json" hidden>
+  </div>
+</header>
+
+<main class="layout">
+  <nav class="folders" id="folders" aria-label="Pastas"></nav>
+
+  <section class="list" aria-label="Atalhos">
+    <div class="list-head"><span id="list-title">Todos</span><span class="muted" id="list-count"></span></div>
+    <div id="list"></div>
+    <div class="empty" id="empty" hidden>
+      <div class="big">✨</div>
+      <h3>Nenhum atalho ainda</h3>
+      <p>Comece pelos seus atalhos prontos ou crie o primeiro.</p>
+      <button class="btn primary" id="seed2">📦 Carregar meus atalhos</button>
+    </div>
+  </section>
+
+  <section class="editor" id="editor" aria-label="Editor">
+    <div class="placeholder" id="placeholder">
+      <div class="big">👈</div>
+      <p>Escolha um atalho na lista ou clique em <b>Novo atalho</b>.</p>
+    </div>
+
+    <div class="card" id="form" hidden>
+      <div class="row head">
+        <button class="emoji-btn" id="f-icon" title="Escolher figurinha">📝</button>
+        <input id="f-title" class="title-input" placeholder="Nome do atalho (ex.: Otoscopia)">
+        <span class="dirty" id="dirty" title="Alterações não salvas" hidden></span>
+      </div>
+      <div class="row meta">
+        <label class="field sc-field">
+          <span>Atalho</span>
+          <input id="f-sc" placeholder="/oto" spellcheck="false">
+        </label>
+        <label class="field">
+          <span>Pasta</span>
+          <select id="f-folder"></select>
+        </label>
+      </div>
+      <div class="check" id="sc-check"></div>
+
+      <div class="toolbar" id="toolbar">
+        <button data-t="menu"><i>🔽</i>Escolha</button>
+        <button data-t="text"><i>🔤</i>Caixa de texto</button>
+        <button data-t="para"><i>📄</i>Parágrafo</button>
+        <button data-t="multi"><i>☑️</i>Várias escolhas</button>
+        <button data-t="toggle"><i>🔀</i>Liga/desliga</button>
+        <button data-t="date"><i>📅</i>Data</button>
+        <button data-t="cursor"><i>📍</i>Cursor</button>
+        <button data-t="note"><i>🗒️</i>Nota</button>
+        <span class="grow"></span>
+        <button class="side" id="help" type="button">❓ Como criar</button>
+        <button class="side" id="mode" type="button">&lt;/&gt; Ver código</button>
+      </div>
+
+      <div class="code" id="code-box">
+        <div class="rich" id="rich" contenteditable="true" spellcheck="false" data-ph="Escreva aqui o texto do atalho…"></div>
+        <pre class="hl" id="hl" aria-hidden="true"></pre>
+        <textarea id="f-text" spellcheck="false" placeholder="Escreva o texto que o atalho vai inserir…"></textarea>
+      </div>
+      <div class="tip" id="tip"></div>
+
+      <div class="preview">
+        <div class="tabs">
+          <button class="tab on" data-tab="form">👀 Como vai aparecer</button>
+          <button class="tab" data-tab="text">📃 Texto final</button>
+        </div>
+        <div class="pane" id="pv-form"></div>
+        <div class="pane" id="pv-text" hidden><pre id="pv-out"></pre></div>
+      </div>
+
+      <div class="row foot">
+        <button class="btn ghost danger" id="del">🗑️ Excluir</button>
+        <button class="btn ghost" id="dup">⧉ Duplicar</button>
+        <button class="btn ghost" id="restore" hidden>↩️ Restaurar original</button>
+        <span class="grow"></span>
+        <span class="muted small">Ctrl+S</span>
+        <button class="btn primary" id="save">Salvar</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="overlay" id="dlg" hidden>
+  <div class="dialog" role="dialog" aria-modal="true">
+    <div class="dlg-head"><span id="dlg-icon">🔤</span><h3 id="dlg-title">Campo</h3></div>
+    <div class="dlg-body" id="dlg-body"></div>
+    <div class="dlg-foot"><button class="btn ghost" id="dlg-cancel">Cancelar</button><button class="btn primary" id="dlg-ok">Inserir</button></div>
+  </div>
+</div>
+
+<div class="pop" id="emoji-pop" hidden></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="engine.js"></script>
+<script src="biblioteca.js"></script>
+<script src="defaults.js"></script>
+<script src="options.js"></script>
+</body>
+</html>
