@@ -26,6 +26,7 @@
   }
   const tail = (t) => JSON.stringify((t || '').slice(-12));
   const onKeyDown = (e) => {
+    if (!e.isTrusted) return; // teclas simuladas pela própria extensão (Google Docs)
     busy = false;
     if (modalKey && modalHost && e.composedPath && e.composedPath().includes(modalHost)) { modalKey(e); return; }
     if (e.ctrlKey || e.metaKey || e.altKey) { typed = ''; return; }
@@ -313,6 +314,57 @@
     });
   }
 
+  // ---------- Google Docs ----------
+  // O Docs desenha o texto num canvas e recebe as teclas numa caixa escondida
+  // (iframe .docs-texteventtarget-iframe). Não dá para ler o texto: o atalho vem
+  // do buffer de teclas; apaga com Backspace simulado e insere como colagem.
+  const isDocsDoc = (doc) => {
+    try {
+      const fe = doc && doc.defaultView && doc.defaultView.frameElement;
+      return !!fe && !!fe.classList && fe.classList.contains('docs-texteventtarget-iframe');
+    } catch (_) { return false; }
+  };
+  function docsKey(t, key, keyCode) {
+    const ev = new KeyboardEvent('keydown', { key, code: key, keyCode, which: keyCode, bubbles: true, cancelable: true, composed: true });
+    if (ev.keyCode !== keyCode) {
+      try { Object.defineProperty(ev, 'keyCode', { get: () => keyCode }); Object.defineProperty(ev, 'which', { get: () => keyCode }); } catch (_) {}
+    }
+    t.dispatchEvent(ev);
+  }
+  function docsFocus(el) {
+    const doc = el.ownerDocument;
+    try { doc.defaultView.focus(); } catch (_) {}
+    const t = el.isConnected ? el : (doc.activeElement && doc.activeElement !== doc.documentElement ? doc.activeElement : doc.body);
+    try { t.focus({ preventScroll: true }); } catch (_) {}
+    return t;
+  }
+  function docsInsert(el, remove, raw, suffix) {
+    const r = finalize(raw);
+    const text = r.text + suffix;
+    const cursor = r.cursor === r.text.length ? text.length : r.cursor;
+    const t = docsFocus(el);
+    for (let i = 0; i < remove; i++) docsKey(t, 'Backspace', 8);
+    const dt = new DataTransfer();
+    dt.setData('text/plain', text);
+    t.dispatchEvent(new ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true, composed: true }));
+    for (let i = 0; i < text.length - cursor; i++) docsKey(t, 'ArrowLeft', 37);
+  }
+  function handleDocs(el) {
+    const m = findMatch(typed);
+    diag('Google Docs teclas=' + tail(typed) + '\natalho=' + (m ? m.sc : 'nenhum') + ' (' + shortcuts.length + ' carregados)');
+    if (!m) return;
+    typed = '';
+    const tpl = snippets[m.sc];
+    if (!hasForm(tpl)) { docsInsert(el, m.remove, tpl, m.suffix); return; }
+    openForm(m.sc, tpl, (res) => {
+      // a janelinha some antes: devolve o foco ao Docs e só então insere
+      setTimeout(() => {
+        busy = true;
+        try { if (res !== null) docsInsert(el, m.remove, res, m.suffix); else docsFocus(el); } catch (_) {} finally { busy = false; }
+      }, 0);
+    });
+  }
+
   // checagem por nome da tag: funciona também para campos de quadros internos
   const isTextField = (el) => !!el && !!el.tagName && (
     el.tagName === 'TEXTAREA' ||
@@ -342,7 +394,8 @@
     } catch (_) {}
     busy = true;
     try {
-      if (isTextField(el)) handleField(el);
+      if (isDocsDoc(el.ownerDocument)) handleDocs(el);
+      else if (isTextField(el)) handleField(el);
       else if (isEditable(el)) handleEditable(el.nodeType === 9 ? el.body : el);
       else diag('alvo não reconhecido: <' + (el && el.tagName ? el.tagName.toLowerCase() : '?') + '> evento=' + e.type + ' teclas=' + tail(typed));
     } finally {
