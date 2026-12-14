@@ -1,12 +1,12 @@
 # 01 · Estado atual
 
-_Atualizado em 10/12/2026._
+_Atualizado em 14/12/2026._
 
 ## Identificação
 | Item | Valor |
 |---|---|
 | Nome | Atalhos de Prontuário |
-| Versão atual do código | **1.5.1** |
+| Versão atual do código | **1.5.2** |
 | Última versão aprovada na loja | 1.4.0 (1.5.0/1.5.1 enviadas ou a enviar) |
 | ID na Chrome Web Store | `olcakfhadkonifboppoibagfjfnepibl` |
 | Conferir versão instalada | `chrome-extension://olcakfhadkonifboppoibagfjfnepibl/manifest.json` |
@@ -27,14 +27,13 @@ _Atualizado em 10/12/2026._
 - Proteção contra duas cópias instaladas (sem texto duplicado).
 
 ## Atalhos na conta do Jairo
-- 37 padrão (defaults.js) + 4 de psiquiatria infantil importados à mão (/pedpsi, /pedeem, /pedcdpsi, /pedrenova) que **ainda não estão em defaults.js**.
-- Após "Apagar tudo e recarregar padrão", os 4 pediátricos somem e precisam ser reimportados (arquivo atalhos-psiquiatria-crianca.json) até entrarem em defaults.js.
+- 42 padrão em defaults.js (inclui os 4 de psiquiatria infantil e /alarmecovid, desde 1.5.2).
+- Regra: todo atalho novo criado em conversa entra em defaults.js na mesma entrega (versão nova), para não se perder no "Apagar tudo e recarregar padrão".
 
 ## Pendências
-1. Enviar o zip 1.5.1 à loja (se a 1.5.0 estiver em análise, cancelar e enviar a 1.5.1).
+1. Enviar o zip 1.5.2 à loja (se houver versão anterior em análise, cancelar e enviar a 1.5.2).
 2. Jairo conferir as planilhas de receitas (conferencia-receitas-novas.csv, 222 linhas; receitas-2-meses-alteracoes.csv) e mandar correções.
 3. Conferir na Portaria 344 vigente as notas de receituário (C1, B1, A3) de cada controlado.
-4. Colocar os 4 atalhos pediátricos em defaults.js.
 
 ## Ideias oferecidas, ainda não feitas
 - Calculadora de dose por peso para pediatria (precisa de fórmula no motor e de tabela validada pelo Jairo).

@@ -102,6 +102,11 @@ const DEFAULT_SNIPPETS = [
     "text": "Reforçados sinais de gravidade, explicados como: respiração muito rápida, costelas ou pescoço \"afundando\" ao respirar, lábios ou dedos roxos, dor no peito ao respirar ou cansaço extremo. Orientada busca imediata por serviço de urgência se houver piora. Paciente verbalizou entendimento."
   },
   {
+    "shortcut": "/alarmecovid",
+    "title": "Sinais de Alarme COVID-19",
+    "text": "Orientado sobre sinais de gravidade, explicados como: falta de ar ou cansaço ao falar, saturação abaixo de 95% (se tiver oxímetro), dor ou pressão no peito que não passa, lábios ou dedos roxos, confusão ou muita sonolência, febre por mais de 3 dias ou piora depois de ter melhorado. Orientados isolamento, uso de máscara perto de outras pessoas e hidratação. Orientada busca imediata por serviço de urgência se houver qualquer sinal. Paciente verbalizou entendimento."
+  },
+  {
     "shortcut": "/alarmepernas",
     "title": "Sinais de Alarme Pernas",
     "text": "Instruído a buscar avaliação urgente se: dor forte na perna, uma perna mais inchada que a outra, perna quente, perda de força ou falta de ar de repente. Paciente ciente."
@@ -193,5 +198,25 @@ const DEFAULT_SNIPPETS = [
     "text": "{formtoggle: name=Hipoglicemia; default=yes}Orientado sobre hipoglicemia (tremor, suor frio, fome, tontura, confusão): tomar meio copo de suco ou refrigerante comum, medir de novo em 15 min e repetir se baixa. Se desmaiar, não dar nada pela boca e chamar SAMU 192.\n{endformtoggle}{formtoggle: name=Hiperglicemia; default=no}Orientado a procurar atendimento se muita sede, urinar muito, vômitos, falta de ar ou glicemia persistente acima de {formtext: name=Valor de alerta; default=300} mg/dL.\n{endformtoggle}{formtoggle: name=Alimentação; default=no}Orientada alimentação: não pular refeições, metade do prato com verduras, evitar açúcar, refrigerantes e sucos.\n{endformtoggle}{formtoggle: name=Exercício; default=no}Orientada caminhada 30 min, 5x por semana, nunca em jejum e levando uma bala ou suco.\n{endformtoggle}{formtoggle: name=Pés; default=no}Orientado olhar os pés diariamente, secar entre os dedos, não andar descalço; ferida ou bolha: procurar a UBS.\n{endformtoggle}{formtoggle: name=Insulina; default=no}Orientado guardar a insulina na geladeira (fora da porta e do congelador), fazer rodízio dos locais e não suspender por conta própria.\n{endformtoggle}{formtoggle: name=Dias de doença; default=no}Orientado que, se febre, vômitos ou diarreia, deve medir a glicemia mais vezes, hidratar-se e procurar a UBS.\n{endformtoggle}Paciente verbalizou compreensão.",
     "folder": "Sinais de alarme",
     "icon": "🩸"
+  },
+  {
+    "shortcut": "/pedpsi",
+    "title": "Anamnese retorno psiquiátrico – criança",
+    "text": "Criança/adolescente em acompanhamento regular neste serviço por {formtext: name=Quadro; default=transtorno mental} em uso de psicofármacos, acompanhada por {formtext: name=Acompanhante (vínculo); default=responsável}. Segundo relato do responsável, mantém estabilidade dos sintomas, com sono, apetite e rotina preservados, sem prejuízo escolar novo. Boa adesão, com administração supervisionada pelo responsável. Nega efeitos adversos. Questionados ativamente, negam ideação suicida, autolesão e auto/heteroagressividade."
+  },
+  {
+    "shortcut": "/pedeem",
+    "title": "Estado mental – criança",
+    "text": "EEM: criança em bom estado geral, colaborativa, interage com o examinador e com o acompanhante, contato visual adequado, humor eutímico, afeto congruente, linguagem adequada para a idade, pensamento organizado, sem alterações de sensopercepção, atividade motora adequada."
+  },
+  {
+    "shortcut": "/pedcdpsi",
+    "title": "Conduta psiquiátrica – criança",
+    "text": "CD: Decisão compartilhada com o responsável e a criança de manter esquema atual. Orientado o responsável a administrar e supervisionar a medicação, não alterar dose nem suspender por conta própria e guardar os remédios fora do alcance de crianças. Explicados os sinais de alarme (pensamentos de morte, autolesão, agitação intensa, sonolência excessiva ou mudança brusca de comportamento); se surgirem, procurar UPA/SAMU 192, CAPSi ou CVV 188. Retorno conforme agendamento ou antes, se necessário. Responsável compreende as orientações."
+  },
+  {
+    "shortcut": "/pedrenova",
+    "title": "Retorno psiquiátrico – criança (formulário)",
+    "text": "Retorno de criança/adolescente para renovação de tratamento{formtext: name=Quadro; before= de }{formtext: name=Idade; before=, ; after= anos}. Acompanhante: {formtext: name=Acompanhante (vínculo); default=mãe}.{formparagraph: name=Fala do responsável (o que mudou); before= Responsável relata: \"; after=\".}{formparagraph: name=Fala da criança; before= A criança relata: \"; after=\".}\n{formmenu: name=Escola; default=—; rendimento estável; melhora do rendimento; queda do rendimento; queixas de comportamento; before=Escola: ; after=. }{formmenu: name=Sono; default=—; preservado; alterado; before=Sono ; after=. }{formmenu: name=Apetite; default=—; preservado; reduzido; aumentado; before=Apetite ; after=. }{formmenu: name=Socialização; default=—; preservada; prejudicada; before=Socialização ; after=. }{formtext: name=Telas (horas/dia); before=Telas: ; after= h/dia. }\n{formmenu: name=Adesão; default=—; regular, supervisionada pelo responsável; irregular; before=Adesão ; after=. }{formmenu: name=Efeitos adversos; default=—; nega; relata; before=Efeitos adversos: ; after=. }{formparagraph: name=Quais efeitos adversos; before=Quais: ; after=. }\n{formmenu: name=Ideação/autolesão; default=—; nega; relata; before=Questionados ativamente sobre ideação suicida, autolesão e auto/heteroagressividade: ; after=. }{formmenu: name=Conversa a sós (adolescente); default=—; realizada; não realizada; before=Conversa a sós com o adolescente: ; after=. }{formmenu: name=Substâncias (adolescente); default=—; nega; relata; before=Álcool/substâncias: ; after=.}\n{formtext: name=Peso; before=Peso ; after= kg}{formtext: name=Estatura; before= | Estatura ; after= cm}{formtext: name=PA; before= | PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}\n{formparagraph: name=Medicações; before=Medicações em uso: }\n{formtext: name=EEM; default=colaborativa, interage com o examinador, humor eutímico, afeto congruente, linguagem adequada para a idade, pensamento organizado, sem alterações de sensopercepção; before=EEM: }\n{formtext: name=HD; before=HD: }\nCD: Em decisão compartilhada com o responsável, {formmenu: name=Conduta; default=mantido esquema atual; ajustado esquema (ver medicações)}.{formtext: name=Orientação específica desta consulta; before= ; after=.} Orientado o responsável a supervisionar a medicação, não alterar dose por conta própria e guardar os remédios fora do alcance. Sinais de alarme explicados (pensamentos de morte, autolesão, agitação intensa, sonolência excessiva); se surgirem, procurar UPA/SAMU 192, CAPSi ou CVV 188. Retorno {formtext: name=Retorno; default=conforme agendamento} ou antes, se necessário. Responsável compreende as orientações."
   }
 ];

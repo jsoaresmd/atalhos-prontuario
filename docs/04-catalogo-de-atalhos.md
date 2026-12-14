@@ -6,7 +6,7 @@
 - Texto sucinto; orientações de alarme curtas.
 - Campo vazio some.
 
-## Padrão (defaults.js, 37)
+## Padrão (defaults.js, 42)
 | Atalho | Título |
 |---|---|
 | /geca | GECA |
@@ -32,6 +32,7 @@
 | /mev | Estilo de vida |
 | /semnet | Atendimento sem sistema |
 | /alarmegeral, /alarmeabd, /alarmetorax, /alarmetce, /alarmedengue, /alarmeresp, /alarmepernas, /alarmeped | Sinais de alarme por tema |
+| /alarmecovid | Sinais de alarme COVID-19 |
 | /alarmedm | Orientações diabetes (hipoglicemia, alimentação, exercício; versão curta) |
 | /alarmes | Sinais de alarme – escolher (formulário) |
 | /sv | Sinais vitais (formulário) |
@@ -40,7 +41,7 @@
 | /rotina | Consulta de crônicos (formulário) |
 | /teste | Teste de todos os modos |
 
-## Importados à mão (ainda fora de defaults.js)
+## Psiquiatria infantil (em defaults.js desde 1.5.2)
 | Atalho | Título |
 |---|---|
 | /pedpsi | Anamnese retorno psiquiátrico – criança |

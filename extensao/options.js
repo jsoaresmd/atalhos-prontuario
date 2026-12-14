@@ -16,10 +16,10 @@ const META = {
   '/mmii': ['Exame físico', '🦵'], '/pele': ['Exame físico', '✋'], '/neuro': ['Exame físico', '⚡'], '/lomb': ['Exame físico', '🦴'],
   '/pediab': ['Exame físico', '🦶'], '/eem': ['Exame físico', '💭'], '/geca': ['Exame físico', '💧'], '/hidr': ['Exame físico', '💧'],
   '/alarmegeral': ['Sinais de alarme', '🚨'], '/alarmeabd': ['Sinais de alarme', '🤢'], '/alarmetorax': ['Sinais de alarme', '💔'],
-  '/alarmetce': ['Sinais de alarme', '🤕'], '/alarmedengue': ['Sinais de alarme', '🦟'], '/alarmeresp': ['Sinais de alarme', '😮‍💨'],
+  '/alarmetce': ['Sinais de alarme', '🤕'], '/alarmedengue': ['Sinais de alarme', '🦟'], '/alarmeresp': ['Sinais de alarme', '😮‍💨'], '/alarmecovid': ['Sinais de alarme', '🦠'],
   '/alarmepernas': ['Sinais de alarme', '🦵'], '/alarmeped': ['Sinais de alarme', '👶'], '/alarmes': ['Sinais de alarme', '🔔'],
   '/cdcron': ['Condutas', '💊'], '/cdpsi': ['Condutas', '🧠'], '/ret': ['Condutas', '📅'], '/mev': ['Condutas', '🥗'], '/alerg': ['Condutas', '🚫'],
-  '/psi': ['Psiquiatria', '🧠'], '/renovapsi': ['Psiquiatria', '🧩'],
+  '/psi': ['Psiquiatria', '🧠'], '/renovapsi': ['Psiquiatria', '🧩'], '/pedpsi': ['Psiquiatria', '🧸'], '/pedeem': ['Psiquiatria', '💭'], '/pedcdpsi': ['Psiquiatria', '📋'], '/pedrenova': ['Psiquiatria', '🧸'],
   '/sv': ['Formulários', '🌡️'], '/exame': ['Formulários', '🩺'], '/teste': ['Formulários', '🧪'],
   '/semnet': ['Registros', '📴'], '/rotina': ['Formulários', '🩺'], '/alarmedm': ['Sinais de alarme', '🩸']
 };

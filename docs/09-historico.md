@@ -15,6 +15,7 @@
 | 1.4.0 | Campo vazio some; botão reset; 78 atalhos (37 + 41 receitas). Primeira publicada e aprovada na loja |
 | 1.5.0 | Biblioteca embutida de 263 receitas fora do limite da conta |
 | 1.5.1 | Quantidade para 2 meses em uso contínuo e psicotrópicos (exceto Notificação A). Código passa a viver no GitHub (jsoaresmd/atalhos-prontuario) |
+| 1.5.2 | /alarmecovid; 4 atalhos de psiquiatria infantil entram em defaults.js (42 padrão) |
 
 ## Pedidos de conteúdo já atendidos
 - /oto com escolha por orelha (normal, cerume impactado, alterada com descrição, sem resposta).
