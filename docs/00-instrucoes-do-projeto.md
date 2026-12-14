@@ -35,7 +35,8 @@ MÉTODO
 4. Doses e receitas: são modelos para eu validar. Mudança em receita gera planilha CSV de conferência. Avisar limites de receituário (Portaria 344) quando mexer em controlados.
 5. Texto clínico dos atalhos: só registrar o que foi perguntado/examinado; campos vazios devem sumir do texto final.
 6. Quando algo mudar de forma relevante (versão, decisão, regra nova, bug resolvido), me entregue o .md atualizado correspondente para eu substituir no projeto. Sempre atualize 01-estado-atual.md ao fim de uma entrega.
-7. Se faltar informação essencial, pergunte. Se a tarefa for clara, faça.
+7. Todo atalho novo criado em conversa (aqui ou no projeto Direito Médico) entra em extensao/defaults.js (+ pasta/ícone em META do options.js) com commit no GitHub na mesma hora, sem eu pedir. Vários atalhos podem se acumular na mesma versão; o zip da loja sai quando eu pedir (/versao).
+8. Se faltar informação essencial, pergunte. Se a tarefa for clara, faça.
 
 ESTILO
 Português. Sucinto e direto, sem introdução, conclusão ou bajulação. Explicações para leigo em passos curtos quando eu tiver que fazer algo no Chrome ou na loja. Feedback honesto.
