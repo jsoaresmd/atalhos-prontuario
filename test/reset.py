@@ -15,8 +15,8 @@ async def main():
         await opt.click('#dlg-ok'); await asyncio.sleep(1.5)
         all_ = await opt.evaluate("chrome.storage.sync.get(null)")
         keys=[k for k in all_ if k.startswith('snip:')]
-        print('count', len(keys), '/velho' in str(keys), all_['snip:/oto']['text'][:40], 'snip:/renovapsi' in all_, 'snip:/rxamox' in all_)
-        print('folders', sorted({v.get('folder') for k,v in all_.items() if k.startswith('snip:')}))
+        print('conta após reset (esperado 0):', len(keys))
+        print('topo:', await opt.inner_text('#count'))
         print('errors', errs)
         await ctx.close()
 asyncio.run(main())

@@ -9,7 +9,7 @@ async def main():
         sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker')
         ext_id = sw.url.split('/')[2]
         opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html')
-        await opt.click('#seed2'); await opt.evaluate("chrome.storage.sync.set({'cfg:debug':true})"); await asyncio.sleep(1)
+        await opt.evaluate("chrome.storage.sync.set({'cfg:debug':true})"); await asyncio.sleep(1)
         pg = await ctx.new_page(); pg.on('console', lambda m: print('CONSOLE', m.text))
         await pg.goto('file:///home/claude/test/page.html'); await asyncio.sleep(1)
         await pg.click('#ta'); await pg.keyboard.type('/acv '); await pg.keyboard.type('/exame'); await asyncio.sleep(0.5)

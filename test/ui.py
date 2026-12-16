@@ -12,7 +12,7 @@ async def main():
         await opt.set_viewport_size({'width':1440,'height':900})
         await opt.goto(f'chrome-extension://{ext_id}/options.html'); await asyncio.sleep(0.5)
         await opt.screenshot(path='test/ui0.png')
-        await opt.click('#seed2'); await asyncio.sleep(1)
+        await asyncio.sleep(1)
         await opt.click('text=Exame físico >> nth=0'); await asyncio.sleep(0.3)
         await opt.click(".item:has-text(\"/acv\")"); await asyncio.sleep(0.5)
         await opt.screenshot(path='test/ui1.png')

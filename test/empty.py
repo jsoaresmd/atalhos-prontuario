@@ -31,7 +31,7 @@ async def main():
         await asyncio.sleep(2)
         sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker')
         ext_id = sw.url.split('/')[2]
-        opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html'); await opt.click('#seed2'); await asyncio.sleep(1)
+        opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html'); await asyncio.sleep(1)
         for sc, spec in CASES:
             d = await ctx.new_page(); await d.goto('file:///home/claude/test/page.html'); await asyncio.sleep(0.8)
             await d.click('#ta'); await d.keyboard.type(sc); await asyncio.sleep(0.4)

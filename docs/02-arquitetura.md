@@ -5,9 +5,9 @@
 |---|---|
 | `manifest.json` | MV3. Permissão só `storage`. content_scripts em `<all_urls>` com `all_frames: true`, `match_about_blank: true`, `run_at: document_start`. Ordem: `engine.js`, `biblioteca.js`, `content.js`. Service worker `background.js`. `options_page: options.html`. Ícones 16/32/48/128. |
 | `engine.js` | Global `AtalhosEngine`: `parseTemplate`, `hasForm`, `buildFields`, `finalize`, `splitOption`, `FORM_CSS`, `FORM_RE`. Interpreta a sintaxe e monta o texto final. Usado pelo content script e pela tela de opções. |
-| `biblioteca.js` | `var ATALHOS_BIBLIOTECA = [...]; self.ATALHOS_BIBLIOTECA = ...` com as 263 receitas. **Gerado** por `receitas/biblioteca_gen.py`; não editar à mão. |
+| `biblioteca.js` | `var ATALHOS_BIBLIOTECA = [...]` com os 92 atalhos do Jairo (de `dados/atalhos-biblioteca.json`) + 263 receitas. **Gerado** por `receitas/biblioteca_gen.py`; não editar à mão. |
 | `content.js` | Escuta digitação, detecta atalho, expande, abre formulário, insere. |
-| `defaults.js` | `DEFAULT_SNIPPETS`: 37 atalhos padrão (sem receitas). Carregados no "Carregar atalhos padrão". |
+| `defaults.js` | `DEFAULT_SNIPPETS`: vazio desde 1.7.0 (tudo está na biblioteca). |
 | `options.html/.css/.js` | Tela de gerenciamento. |
 | `background.js` | Abre a tela de opções na instalação e ao clicar no ícone. |
 
@@ -37,6 +37,7 @@
 | Texto duplicado/truncado com duas cópias instaladas | Dono por página (`data-atalhos-owner` = runtime.id) e evento tratado uma vez só (`data-atalhos-ev`) |
 | `/ret` era prefixo de `/retpsi` | Atalho que é prefixo de outro só expande após espaço; nomes sem prefixo comum |
 | Formulário preso aberto | Checagem `isConnected` no estado do modal |
+| Google Docs desenha o texto em canvas; teclas vão para iframe escondido `.docs-texteventtarget-iframe` (1.5.2) | `isDocsDoc` detecta esse iframe; atalho lido só do buffer de teclas; apaga com `keydown` Backspace simulado (keyCode 8), insere com evento `paste` (DataTransfer text/plain), posiciona o cursor com ArrowLeft (keyCode 37). Foco devolvido ao elemento que recebeu a tecla. `onKeyDown` ignora eventos não confiáveis (`!e.isTrusted`) |
 - O formulário abre em `window.top`.
 - Badge de diagnóstico: id `atalhos-prontuario-diag`, some quando o diagnóstico é desligado. Não usar com pacientes reais.
 

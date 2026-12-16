@@ -17,7 +17,7 @@ async def main():
         await pg.set_viewport_size({'width':440,'height':280})
         await pg.goto('file:///home/claude/test/shots/promo.html'); await asyncio.sleep(0.3); await pg.screenshot(path=OUT+'bloco-promocional-440x280.png'); rgb(OUT+'bloco-promocional-440x280.png')
         opt = await ctx.new_page(); await opt.set_viewport_size({'width':1280,'height':800})
-        await opt.goto(f'chrome-extension://{ext_id}/options.html'); await opt.click('#seed2'); await asyncio.sleep(1)
+        await opt.goto(f'chrome-extension://{ext_id}/options.html'); await asyncio.sleep(1)
         await opt.click('text=Formulários >> nth=0'); await opt.click('.item:has-text("/teste")'); await asyncio.sleep(0.5)
         await opt.screenshot(path=OUT+'3-tela-de-criacao.png'); rgb(OUT+'3-tela-de-criacao.png')
         d = await ctx.new_page(); await d.set_viewport_size({'width':1280,'height':800})

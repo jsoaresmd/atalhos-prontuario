@@ -10,7 +10,7 @@ async def main():
         ext_id = sw.url.split('/')[2]
         opt = await ctx.new_page(); opt.on('pageerror', lambda e: print('ERR', e))
         await opt.goto(f'chrome-extension://{ext_id}/options.html')
-        await opt.click('#seed2'); await opt.evaluate("chrome.storage.sync.set({'cfg:debug':true})"); await asyncio.sleep(1)
+        await opt.evaluate("chrome.storage.sync.set({'cfg:debug':true})"); await asyncio.sleep(1)
         pg = await ctx.new_page(); await pg.goto('file:///home/claude/test/page2.html'); await asyncio.sleep(1)
         await pg.click('#ce'); await pg.keyboard.type('/acv'); await asyncio.sleep(0.3)
         await pg.screenshot(path='/home/claude/test/diag.png')

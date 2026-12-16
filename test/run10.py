@@ -10,7 +10,7 @@ async def main():
         sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker')
         ext_id = sw.url.split('/')[2]
         opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html')
-        await opt.click('#seed2'); await asyncio.sleep(0.5)
+        await asyncio.sleep(0.5)
         await opt.evaluate("(l)=>{const o={}; for(const s of l) o['snip:'+s.shortcut]={title:s.title,text:s.text}; return chrome.storage.sync.set(o)}", TESTE)
         await opt.evaluate("chrome.storage.sync.set({'cfg:debug':true})"); await asyncio.sleep(0.5); await opt.evaluate("chrome.storage.sync.set({'cfg:debug':false})"); await asyncio.sleep(0.5)
         pg = await ctx.new_page(); await pg.goto('file:///home/claude/test/ipmblur.html'); await asyncio.sleep(3)

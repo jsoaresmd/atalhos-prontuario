@@ -2,7 +2,7 @@
 
 ## Dados do item (já cadastrado)
 - Painel: https://chrome.google.com/webstore/devconsole (conta do Jairo, taxa de US$ 5 paga).
-- Visibilidade: Privada; testadores de confiança definidos em **Conta → Testadores de confiança**.
+- Visibilidade: **Não listada** desde a 1.5.1 (não aparece na busca; instala quem tiver o link). Antes era Privada, com testadores de confiança.
 - Categoria: Produtividade → Ferramentas. Idioma: Português (Brasil).
 - Política de privacidade: https://drjairosoares.com.br/politica-de-privacidade-atalhos-de-prontuario/
 - Uso de dados declarado: "Atividade do usuário" e "Conteúdo do site" marcados; sem venda/transferência; não houve pergunta de código remoto.

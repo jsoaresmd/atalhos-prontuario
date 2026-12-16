@@ -9,7 +9,7 @@ async def main():
         sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker')
         ext_id = sw.url.split('/')[2]
         opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html')
-        await opt.click('#seed2'); await opt.evaluate("chrome.storage.sync.set({'cfg:debug':true})"); await asyncio.sleep(1)
+        await opt.evaluate("chrome.storage.sync.set({'cfg:debug':true})"); await asyncio.sleep(1)
         pg = await ctx.new_page(); await pg.goto('file:///home/claude/test/ipmlike.html'); await asyncio.sleep(3)
         ed = pg.frame_locator('#fr').frame_locator('#ed').locator('body')
         await ed.click(); await pg.keyboard.type('/acv '); await asyncio.sleep(0.3)

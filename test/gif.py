@@ -15,7 +15,7 @@ async def main():
         await asyncio.sleep(2)
         sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker')
         ext_id = sw.url.split('/')[2]
-        opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html'); await opt.click('#seed2'); await asyncio.sleep(1)
+        opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html'); await asyncio.sleep(1)
         pg = await ctx.new_page(); await pg.set_viewport_size({'width':1100,'height':685})
         await pg.goto('file:///home/claude/test/demo.html'); await asyncio.sleep(1)
         await pg.click('#ed'); await snap(pg, 800)

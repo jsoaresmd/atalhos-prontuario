@@ -9,7 +9,7 @@ async def main():
         sw = ctx.service_workers[0] if ctx.service_workers else await ctx.wait_for_event('serviceworker')
         ext_id = sw.url.split('/')[2]
         opt = await ctx.new_page(); await opt.goto(f'chrome-extension://{ext_id}/options.html')
-        await opt.click('#seed2'); await asyncio.sleep(1)
+        await asyncio.sleep(1)
         pg = await ctx.new_page(); await pg.goto('file:///home/claude/test/docwrite.html'); await asyncio.sleep(3.5)
         fr = pg.frame_locator('#fr')
         await fr.locator('#ta2').click(); await pg.keyboard.type('/acv /sv'); await asyncio.sleep(0.4)

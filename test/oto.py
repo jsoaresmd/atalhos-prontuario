@@ -11,7 +11,7 @@ async def main():
         ext_id = sw.url.split('/')[2]
         opt = await ctx.new_page(); errs=[]; opt.on('pageerror', lambda e: errs.append(str(e)))
         await opt.set_viewport_size({'width':1440,'height':900})
-        await opt.goto(f'chrome-extension://{ext_id}/options.html'); await opt.click('#seed2'); await asyncio.sleep(1)
+        await opt.goto(f'chrome-extension://{ext_id}/options.html'); await asyncio.sleep(1)
         await opt.evaluate("(l)=>{const o={}; for(const s of l) o['snip:'+s.shortcut]={title:s.title,text:s.text,folder:s.folder,icon:s.icon}; return chrome.storage.sync.set(o)}", OTO)
         await asyncio.sleep(0.5)
         await opt.click('.item:has-text("/oto")'); await asyncio.sleep(0.5)
