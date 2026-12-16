@@ -3,8 +3,8 @@ const $ = (id) => document.getElementById(id);
 const E = AtalhosEngine;
 
 // ---------- pastas e figurinhas padrão ----------
-const FOLDER_ORDER = ['Exame físico', 'Sinais de alarme', 'Condutas', 'Psiquiatria', 'Formulários', 'Registros', 'Rx Dor e inflamação', 'Rx Infecções', 'Rx Respiratório e alergia', 'Rx Digestivo', 'Rx Cardiovascular', 'Rx Endócrino e diabetes', 'Rx Saúde mental', 'Rx Neurologia', 'Rx Mulher e urologia', 'Rx Pele', 'Rx Olhos e ouvidos', 'Rx Vitaminas e outros'];
-const FOLDER_ICONS = { 'Exame físico': '🩺', 'Sinais de alarme': '🚨', 'Condutas': '📋', 'Psiquiatria': '🧠', 'Formulários': '🧾', 'Registros': '🗂️', 'Geral': '📁', 'Rx Dor e inflamação': '💊', 'Rx Infecções': '🦠', 'Rx Respiratório e alergia': '🫁', 'Rx Digestivo': '🍽️', 'Rx Cardiovascular': '❤️', 'Rx Endócrino e diabetes': '🩸', 'Rx Saúde mental': '🧠', 'Rx Neurologia': '⚡', 'Rx Mulher e urologia': '🌸', 'Rx Pele': '🧴', 'Rx Olhos e ouvidos': '👁️', 'Rx Vitaminas e outros': '🧪' };
+const FOLDER_ORDER = ['Exame físico', 'Avaliação', 'Sinais de alarme', 'Condutas', 'Psiquiatria', 'Formulários', 'Registros', 'Atestados', 'Prontuário Modelo', 'Rx Dor e inflamação', 'Rx Infecções', 'Rx Respiratório e alergia', 'Rx Digestivo', 'Rx Cardiovascular', 'Rx Endócrino e diabetes', 'Rx Saúde mental', 'Rx Neurologia', 'Rx Mulher e urologia', 'Rx Pele', 'Rx Olhos e ouvidos', 'Rx Vitaminas e outros'];
+const FOLDER_ICONS = { 'Exame físico': '🩺', 'Sinais de alarme': '🚨', 'Condutas': '📋', 'Psiquiatria': '🧠', 'Formulários': '🧾', 'Registros': '🗂️', 'Avaliação': '🧭', 'Atestados': '📄', 'Prontuário Modelo': '📝', 'Geral': '📁', 'Rx Dor e inflamação': '💊', 'Rx Infecções': '🦠', 'Rx Respiratório e alergia': '🫁', 'Rx Digestivo': '🍽️', 'Rx Cardiovascular': '❤️', 'Rx Endócrino e diabetes': '🩸', 'Rx Saúde mental': '🧠', 'Rx Neurologia': '⚡', 'Rx Mulher e urologia': '🌸', 'Rx Pele': '🧴', 'Rx Olhos e ouvidos': '👁️', 'Rx Vitaminas e outros': '🧪' };
 const LIB = (self.ATALHOS_BIBLIOTECA || []);
 const libNorm = (t) => String(t || '').replace(/(name=(?:Quantidade|Duração); default=)[^;}]*/g, '$1');
 const LIBMAP = Object.fromEntries(LIB.map((s) => [s.shortcut, s]));
@@ -128,7 +128,7 @@ function renderList() {
     .sort((a, b) => (a.title || a.shortcut).localeCompare(b.title || b.shortcut));
   $('list-title').textContent = folder === '*' ? '✨ Todos' : fIcon(folder) + ' ' + folder;
   $('list-count').textContent = shown.length + (shown.length === 1 ? ' atalho' : ' atalhos');
-  $('empty').hidden = items.some((i) => !i.lib);
+  $('empty').hidden = items.length > 0;
   const nLib = items.filter((i) => i.lib).length;
   const pct = Math.round(bytesUsed / 102400 * 100);
   $('count').textContent = items.length + ' atalhos (' + (items.length - nLib) + ' seus + ' + nLib + ' da biblioteca) · espaço na conta: ' + pct + '%';
@@ -861,7 +861,7 @@ $('debug').onchange = () => { chrome.storage.sync.set({ 'cfg:debug': $('debug').
 $('seed2').onclick = seed;
 
 async function resetAll() {
-  const ok = await confirmDialog('🔄', 'Apagar tudo e recarregar?', 'Todos os seus atalhos serão apagados e substituídos pelos atalhos padrão atualizados (' + DEFAULT_SNIPPETS.length + ' + ' + LIB.length + ' receitas da biblioteca). Atalhos que você criou ou editou serão perdidos: exporte um backup antes, se quiser guardá-los.', 'Apagar e recarregar');
+  const ok = await confirmDialog('🔄', 'Apagar tudo e recarregar?', 'Seus atalhos próprios e suas edições serão apagados. Fica só a biblioteca da extensão (' + LIB.length + ' atalhos e receitas), na versão original. Exporte um backup antes, se quiser guardar algo.', 'Apagar e recarregar');
   if (!ok) return;
   const all = await chrome.storage.sync.get(null);
   const keys = Object.keys(all).filter((k) => k.startsWith('snip:') || k.startsWith('hide:'));
@@ -884,7 +884,7 @@ async function seed() {
     added++;
   }
   if (added) await chrome.storage.sync.set(obj);
-  toast(added ? '📦 ' + added + ' atalhos adicionados' : 'Você já tem todos os atalhos padrão');
+  if (added) toast('📦 ' + added + ' atalhos adicionados');
 }
 
 function exportBackup() {

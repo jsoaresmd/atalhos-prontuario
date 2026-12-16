@@ -1,0 +1,646 @@
+[
+  {
+    "shortcut": "/+abd",
+    "title": "Abdome – alterado",
+    "text": "Abdome:{formmenu: name=Achados; globoso; distendido; RHA diminuídos; RHA aumentados; timpânico; doloroso à palpação; defesa; descompressão brusca dolorosa; massa palpável; hepatomegalia; esplenomegalia; Murphy positivo; multiple=yes; before= }{formtext: name=Localização; before= | em }{formmenu: name=Intensidade da dor; default=—; leve; moderada; intensa; before= | dor }{formtext: name=Detalhes; before= | }",
+    "folder": "Exame físico",
+    "icon": "🩻"
+  },
+  {
+    "shortcut": "/+acv",
+    "title": "Cardiovascular – alterado",
+    "text": "ACV:{formmenu: name=Ritmo; default=—; RCR; ritmo irregular; before= }{formmenu: name=Bulhas; default=—; 2T, BNF; bulhas hipofonéticas; B3; B4; before= | }{formtext: name=Sopro (foco, tempo, +/6); before= | sopro }{formmenu: name=Outros achados; estase jugular a 45°; atrito pericárdico; multiple=yes; before= | }{formtext: name=FC; before= | FC ; after= bpm}{formtext: name=Detalhes; before= | }",
+    "folder": "Exame físico",
+    "icon": "❤️"
+  },
+  {
+    "shortcut": "/+ar",
+    "title": "Respiratório – alterado",
+    "text": "AR:{formmenu: name=Achados; taquipneia; tiragem subcostal; tiragem intercostal; uso de musculatura acessória; batimento de asa nasal; expiração prolongada; MV diminuído; sibilos; roncos; estertores crepitantes; estertores subcrepitantes; estridor; multiple=yes; before= }{formtext: name=Localização; before= | em }{formmenu: name=Intensidade; default=—; esparsos; difusos; leve; moderada; intensa; before= | }{formtext: name=FR; before= | FR ; after= irpm}{formtext: name=SatO2; before= | SatO2 ; after=% em ar ambiente}{formtext: name=Detalhes; before= | }",
+    "folder": "Exame físico",
+    "icon": "🫁"
+  },
+  {
+    "shortcut": "/+crianca",
+    "title": "Geral criança – alterado",
+    "text": "Ao exame:{formmenu: name=Estado geral; default=—; BEG; REG; MEG; before= }{formmenu: name=Atividade; default=—; ativo e interativo; hipoativo; irritado; sonolento, difícil de despertar; before= | }{formmenu: name=Alterações; descorado; desidratado; cianótico; ictérico; gemente; toxemiado; multiple=yes; before= | }{formtext: name=Detalhes; before= | }",
+    "folder": "Exame físico",
+    "icon": "🧒"
+  },
+  {
+    "shortcut": "/+eem",
+    "title": "Estado mental – alterado",
+    "text": "EEM:{formmenu: name=Autocuidado; default=—; preservado; prejudicado; before= autocuidado }{formmenu: name=Atitude; default=—; colaborativo; pouco colaborativo; desconfiado; hostil; before= | }{formmenu: name=Consciência; default=—; vígil; sonolento; confuso; before= | }{formmenu: name=Orientação; default=—; orientado; desorientado => desorientado ___; before= | }{formmenu: name=Humor; default=—; eutímico; deprimido; ansioso; irritável; eufórico; before= | humor }{formmenu: name=Afeto; default=—; congruente; embotado; incongruente; lábil; before= | afeto }{formmenu: name=Pensamento; default=—; lógico e coerente; acelerado; lentificado; desorganizado; before= | pensamento }{formmenu: name=Conteúdo; default=—; sem conteúdo delirante; ideias delirantes => ideias delirantes ___; ideias de morte => ideias de morte ___; before= | }{formmenu: name=Sensopercepção; default=—; sem alterações; alucinações => alucinações ___; before= | sensopercepção }{formmenu: name=Juízo crítico; default=—; preservado; prejudicado; before= | juízo crítico }",
+    "folder": "Exame físico",
+    "icon": "💭"
+  },
+  {
+    "shortcut": "/+geca",
+    "title": "Hidratação – alterado (tabela MS)",
+    "text": "Avaliação de hidratação:{formmenu: name=Estado geral; default=—; alerta; irritado, intranquilo; comatoso, hipotônico; before= estado geral }{formmenu: name=Olhos; default=—; normais; fundos; muito fundos e secos; before= | olhos }{formmenu: name=Lágrimas; default=—; presentes; ausentes; before= | lágrimas }{formmenu: name=Boca e língua; default=—; úmidas; secas; muito secas; before= | boca e língua }{formmenu: name=Sede; default=—; bebe normalmente; sedento, bebe rápido e avidamente; bebe mal ou não consegue beber; before= | }{formmenu: name=Sinal da prega; default=—; desaparece rapidamente; desaparece lentamente; desaparece muito lentamente; before= | prega }{formmenu: name=Pulso; default=—; cheio; rápido, débil; muito débil ou ausente; before= | pulso }{formmenu: name=Enchimento capilar; default=—; normal; prejudicado; muito prejudicado; before= | enchimento capilar }\n{formmenu: name=Classificação; default=—; Sem desidratação (Plano A); Com desidratação (Plano B); Desidratação grave (Plano C); before=Classificação: ; after=.}",
+    "folder": "Exame físico",
+    "icon": "💧"
+  },
+  {
+    "shortcut": "/+geral",
+    "title": "Geral adulto – alterado",
+    "text": "Ao exame:{formmenu: name=Estado geral; default=—; BEG; REG; MEG; before= }{formmenu: name=Consciência; default=—; LOTE; sonolento; confuso; agitado; before= | }{formmenu: name=Alterações; descorado; desidratado; ictérico; cianótico; sudoreico; febril ao toque; multiple=yes; before= | }{formtext: name=Detalhes (ex.: descorado 2+/4+); before= | }",
+    "folder": "Exame físico",
+    "icon": "🧍"
+  },
+  {
+    "shortcut": "/+lomb",
+    "title": "Coluna lombar – alterada",
+    "text": "Coluna lombar:{formmenu: name=Achados; contratura paravertebral; dor à palpação paravertebral; dor à palpação de processos espinhosos; limitação da flexão; escoliose antálgica; multiple=yes; before= }{formmenu: name=Lado; default=—; à direita; à esquerda; bilateral; before= | }{formmenu: name=Lasègue; default=—; negativo bilateralmente; positivo => positivo ___; before= | Lasègue }{formmenu: name=Força em MMII; default=—; preservada e simétrica; reduzida => reduzida ___; before= | força em MMII }{formmenu: name=Reflexos; default=—; patelares e aquileus presentes e simétricos; alterados => alterados ___; before= | reflexos }{formmenu: name=Sensibilidade; default=—; preservada; alterada => alterada ___; before= | sensibilidade }{formtext: name=Detalhes; before= | }",
+    "folder": "Exame físico",
+    "icon": "🦴"
+  },
+  {
+    "shortcut": "/+mmii",
+    "title": "Membros inferiores – alterado",
+    "text": "MMII:{formmenu: name=Achados; edema; empastamento de panturrilha; assimetria de diâmetro; calor local; hiperemia; varizes; pulsos diminuídos; úlcera; multiple=yes; before= }{formmenu: name=Lado; default=—; à direita; à esquerda; bilateral; before= | }{formmenu: name=Edema (grau); default=—; 1+/4+; 2+/4+; 3+/4+; 4+/4+; before= | edema }{formtext: name=Detalhes (local, medidas); before= | }",
+    "folder": "Exame físico",
+    "icon": "🦵"
+  },
+  {
+    "shortcut": "/+neuro",
+    "title": "Neurológico – alterado",
+    "text": "Neuro:{formtext: name=Glasgow; before= Glasgow }{formmenu: name=Pupilas; default=—; isocóricas e fotorreagentes; anisocóricas => anisocóricas ___; before= | pupilas }{formmenu: name=Força; default=—; preservada e simétrica; reduzida => reduzida ___; before= | força }{formmenu: name=Sensibilidade; default=—; preservada; alterada => alterada ___; before= | sensibilidade }{formmenu: name=Marcha; default=—; sem alterações; alterada => alterada ___; before= | marcha }{formmenu: name=Sinais; rigidez de nuca; Kernig positivo; Brudzinski positivo; Romberg positivo; dismetria; disartria; paralisia facial; nistagmo; multiple=yes; before= | }{formtext: name=Detalhes; before= | }",
+    "folder": "Exame físico",
+    "icon": "⚡"
+  },
+  {
+    "shortcut": "/+oro",
+    "title": "Oroscopia – alterada",
+    "text": "Oroscopia:{formmenu: name=Achados; hiperemia de orofaringe; exsudato amigdaliano; petéquias em palato; vesículas ou úlceras; abaulamento periamigdaliano; desvio de úvula; mucosas secas; multiple=yes; before= }{formmenu: name=Amígdalas; default=—; grau I; grau II; grau III; grau IV; before= | amígdalas }{formmenu: name=Lado; default=—; à direita; à esquerda; bilateral; before= | }{formtext: name=Detalhes; before= | }",
+    "folder": "Exame físico",
+    "icon": "👄"
+  },
+  {
+    "shortcut": "/+oto",
+    "title": "Otoscopia – alterada (por orelha)",
+    "text": "Otoscopia:{formmenu: name=Orelha direita; default=—; Normal => CAE livre, MT íntegra, translúcida e com reflexo luminoso; Cerume impactado => CAE com cerume impactado, impedindo a visualização da MT; MT hiperemiada; MT hiperemiada e abaulada; MT opaca, sem reflexo luminoso; Otorreia => CAE com secreção ___; Perfuração => MT com perfuração ___; Otite externa (exame) => CAE edemaciado, hiperemiado e doloroso à manipulação do trago; Outra => ___; before= à direita, ; after=.}{formmenu: name=Orelha esquerda; default=—; Normal => CAE livre, MT íntegra, translúcida e com reflexo luminoso; Cerume impactado => CAE com cerume impactado, impedindo a visualização da MT; MT hiperemiada; MT hiperemiada e abaulada; MT opaca, sem reflexo luminoso; Otorreia => CAE com secreção ___; Perfuração => MT com perfuração ___; Otite externa (exame) => CAE edemaciado, hiperemiado e doloroso à manipulação do trago; Outra => ___; before= À esquerda, ; after=.}{formmenu: name=Retroauricular; default=—; sem dor ou abaulamento; com dor e abaulamento; before= Região retroauricular ; after=.}",
+    "folder": "Exame físico",
+    "icon": "👂"
+  },
+  {
+    "shortcut": "/+pediab",
+    "title": "Pé diabético – alterado",
+    "text": "Pés:{formmenu: name=Achados; pele seca ou fissuras; calosidade; deformidade; micose interdigital; onicomicose; úlcera; sinais de infecção; multiple=yes; before= }{formtext: name=Localização; before= | em }{formmenu: name=Monofilamento; default=—; sensibilidade preservada bilateralmente; sensibilidade reduzida => sensibilidade reduzida ___; before= | monofilamento: }{formmenu: name=Pulsos pediosos; default=—; palpáveis e simétricos; diminuídos => diminuídos ___; ausentes => ausentes ___; before= | pulsos pediosos }{formmenu: name=Risco (IWGDF); default=—; 0; 1; 2; 3; before= | risco IWGDF }",
+    "folder": "Exame físico",
+    "icon": "🦶"
+  },
+  {
+    "shortcut": "/+pele",
+    "title": "Pele – alterada",
+    "text": "Pele:{formmenu: name=Achados; palidez; icterícia; exantema maculopapular; petéquias; vesículas; pústulas; descamação; placa eritematosa; lesão ulcerada; sinais flogísticos; multiple=yes; before= }{formtext: name=Localização; before= | em }{formtext: name=Tamanho; before= | }{formtext: name=Descrição; before= | }",
+    "folder": "Exame físico",
+    "icon": "✋"
+  },
+  {
+    "shortcut": "/+pesc",
+    "title": "Pescoço – alterado",
+    "text": "Pescoço:{formtext: name=Linfonodos (local, tamanho, consistência, mobilidade, dor); before= linfonodomegalia }{formmenu: name=Tireoide; default=—; aumentada difusamente; nódulo palpável => nódulo palpável ___; before= | tireoide }{formtext: name=Outros; before= | }",
+    "folder": "Exame físico",
+    "icon": "🧣"
+  },
+  {
+    "shortcut": "/abd",
+    "title": "Abdome",
+    "text": "Abdome: flácido, RHA presentes, indolor à palpação, sem massas ou visceromegalias palpáveis.",
+    "folder": "Exame físico",
+    "icon": "🩻"
+  },
+  {
+    "shortcut": "/acv",
+    "title": "Cardiovascular",
+    "text": "ACV: RCR 2T, BNF, sem sopros.",
+    "folder": "Exame físico",
+    "icon": "❤️"
+  },
+  {
+    "shortcut": "/alarmeabd",
+    "title": "Alarme – dor abdominal",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: dor forte que não melhora com o remédio ou que vai piorando, barriga dura, vômitos que não param, vômito com sangue, fezes pretas ou com sangue, febre, tontura ou desmaio, pele ou olhos amarelos, parar de evacuar e de soltar gases{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "🤢"
+  },
+  {
+    "shortcut": "/alarmeasma",
+    "title": "Alarme – asma/sibilância",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: falta de ar que não melhora com a bombinha, precisar da bombinha antes de 4 horas, costelas ou pescoço afundando ao respirar, dificuldade para falar ou mamar, lábios ou unhas roxos, muito sono ou agitação{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "😮‍💨"
+  },
+  {
+    "shortcut": "/alarmecef",
+    "title": "Alarme – cefaleia",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: dor de cabeça de repente e muito forte, a pior da vida, dor com febre e pescoço duro, fraqueza ou formigamento em um lado do corpo, boca torta, dificuldade para falar ou enxergar, confusão ou desmaio, convulsão, dor que piora a cada dia ou que acorda à noite com vômitos{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "🤕"
+  },
+  {
+    "shortcut": "/alarmecovid",
+    "title": "Sinais de Alarme COVID-19",
+    "text": "Orientado sobre sinais de gravidade, explicados como: falta de ar ou cansaço ao falar, saturação abaixo de 95% (se tiver oxímetro), dor ou pressão no peito que não passa, lábios ou dedos roxos, confusão ou muita sonolência, febre por mais de 3 dias ou piora depois de ter melhorado. Orientados isolamento, uso de máscara perto de outras pessoas e hidratação. Orientada busca imediata por serviço de urgência se houver qualquer sinal. Paciente verbalizou entendimento.",
+    "folder": "Sinais de alarme",
+    "icon": "🦠"
+  },
+  {
+    "shortcut": "/alarmedengue",
+    "title": "Sinais de Alarme Dengue",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: dor forte e contínua na barriga, vômitos que não param, tontura ao levantar, sangramento (pintinhas vermelhas na pele, sangue na gengiva ou no nariz), muito sono ou irritação. Reforçado beber bastante líquido.",
+    "folder": "Sinais de alarme",
+    "icon": "🦟"
+  },
+  {
+    "shortcut": "/alarmediar",
+    "title": "Alarme – diarreia/desidratação",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: boca muito seca, olhos fundos, muita sede ou não conseguir beber, pouco xixi ou fralda seca por mais de 6 horas, sangue nas fezes, vômitos que não deixam tomar o soro, criança muito mole ou irritada, febre alta{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou a UBS.",
+    "folder": "Sinais de alarme",
+    "icon": "💧"
+  },
+  {
+    "shortcut": "/alarmedm",
+    "title": "Orientações diabetes",
+    "text": "{formtoggle: name=Hipoglicemia; default=no}Orientado sobre hipoglicemia (tremor, suor frio, fome, tontura, confusão): tomar meio copo de suco ou refrigerante comum, medir de novo em 15 min e repetir se baixa. Se desmaiar, não dar nada pela boca e chamar SAMU 192.\n{endformtoggle}{formtoggle: name=Hiperglicemia; default=no}Orientado a procurar atendimento se muita sede, urinar muito, vômitos, falta de ar ou glicemia persistente acima de {formtext: name=Valor de alerta; default=300} mg/dL.\n{endformtoggle}{formtoggle: name=Alimentação; default=no}Orientada alimentação: não pular refeições, metade do prato com verduras, evitar açúcar, refrigerantes e sucos.\n{endformtoggle}{formtoggle: name=Exercício; default=no}Orientada caminhada 30 min, 5x por semana, nunca em jejum e levando uma bala ou suco.\n{endformtoggle}{formtoggle: name=Pés; default=no}Orientado olhar os pés diariamente, secar entre os dedos, não andar descalço; ferida ou bolha: procurar a UBS.\n{endformtoggle}{formtoggle: name=Insulina; default=no}Orientado guardar a insulina na geladeira (fora da porta e do congelador), fazer rodízio dos locais e não suspender por conta própria.\n{endformtoggle}{formtoggle: name=Dias de doença; default=no}Orientado que, se febre, vômitos ou diarreia, deve medir a glicemia mais vezes, hidratar-se e procurar a UBS.\n{endformtoggle}",
+    "folder": "Sinais de alarme",
+    "icon": "🩸"
+  },
+  {
+    "shortcut": "/alarmefebre",
+    "title": "Alarme – febre em criança",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: febre em bebê com menos de 3 meses, febre por mais de 3 dias, criança muito mole ou difícil de acordar mesmo sem febre, manchas roxas ou vermelhas que não somem ao apertar a pele, respiração rápida ou com esforço, convulsão, pescoço duro ou moleira estufada, vômitos repetidos ou recusa de líquidos, pouco xixi{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "🤒"
+  },
+  {
+    "shortcut": "/alarmegest",
+    "title": "Alarme – gestante",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: sangramento pela vagina, perda de líquido, bebê mexendo menos ou parado, dor de cabeça forte, visão embaçada ou pontos brilhantes, dor forte na boca do estômago, inchaço de rosto e mãos de repente, febre, contrações regulares antes do tempo, convulsão{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar a maternidade de referência{formtext: name=Maternidade; before= (; after=)} ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "🤰"
+  },
+  {
+    "shortcut": "/alarmeglicemia",
+    "title": "Alarme – DM descompensado",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: muita sede e muito xixi, vômitos, dor na barriga, respiração rápida ou funda, sonolência ou confusão, glicemia acima de {formtext: name=Glicemia de alerta (mg/dL); default=300} que não baixa, glicemia abaixo de 70 que não melhora com açúcar{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "🩸"
+  },
+  {
+    "shortcut": "/alarmehas",
+    "title": "Alarme – HAS",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: dor no peito, falta de ar, fraqueza ou dormência em um lado do corpo, boca torta, fala enrolada, dor de cabeça muito forte com vômitos, visão embaçada ou dupla, confusão, pressão acima de 18 por 12 junto com algum desses sintomas{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "❤️"
+  },
+  {
+    "shortcut": "/alarmeitu",
+    "title": "Alarme – ITU",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: febre, calafrios, dor nas costas ou na lateral da barriga, vômitos que impedem tomar o remédio, confusão ou fraqueza intensa, falta de melhora após 48 horas de antibiótico{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou a UBS.",
+    "folder": "Sinais de alarme",
+    "icon": "🚻"
+  },
+  {
+    "shortcut": "/alarmeivas",
+    "title": "Alarme – IVAS/otite",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: falta de ar ou respiração rápida, chiado no peito, febre por mais de 3 dias ou que volta depois de melhorar, dor de ouvido forte que não melhora com o remédio, inchaço ou vermelhidão atrás da orelha, dificuldade para engolir ou abrir a boca, pescoço duro, muito sono ou moleza{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou a UBS.",
+    "folder": "Sinais de alarme",
+    "icon": "🤧"
+  },
+  {
+    "shortcut": "/alarmelomb",
+    "title": "Alarme – lombalgia",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: perda de força nas pernas, dormência na região genital ou entre as nádegas, dificuldade para urinar ou perda do controle da urina ou das fezes, febre, dor que não melhora em repouso ou que acorda à noite, perda de peso sem motivo{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA.",
+    "folder": "Sinais de alarme",
+    "icon": "🦴"
+  },
+  {
+    "shortcut": "/alarmemental",
+    "title": "Alarme – saúde mental com risco",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: pensamentos de se machucar ou de tirar a própria vida, fazer planos ou despedidas, piora forte da tristeza ou da falta de esperança, agitação intensa ou agressividade, ouvir vozes ou ver coisas, ficar dias sem dormir, uso exagerado de álcool ou drogas, efeitos fortes do remédio como muito sono, rigidez ou tremores{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar CAPS, UPA, SAMU 192 ou CVV 188.{formtoggle: name=Orientado acompanhante (meios); default=no} Orientado o acompanhante a não deixar o paciente sozinho em crise e a guardar fora do alcance medicamentos e objetos que possam ferir.{endformtoggle}",
+    "folder": "Sinais de alarme",
+    "icon": "🧠"
+  },
+  {
+    "shortcut": "/alarmepernas",
+    "title": "Sinais de Alarme Pernas",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: dor forte na perna, uma perna mais inchada que a outra, perna quente, perda de força ou falta de ar de repente.",
+    "folder": "Sinais de alarme",
+    "icon": "🦵"
+  },
+  {
+    "shortcut": "/alarmepueri",
+    "title": "Alarme – puericultura",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: febre em bebê com menos de 3 meses, respiração rápida ou com esforço, recusa de mamar, vômitos repetidos, bebê muito mole, difícil de acordar ou com choro fraco, convulsão, pele amarela que aumenta ou chega à barriga e às pernas, umbigo vermelho, com pus ou mau cheiro, menos de 6 fraldas molhadas por dia, manchas roxas na pele{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, procurar UPA ou SAMU 192.",
+    "folder": "Sinais de alarme",
+    "icon": "👶"
+  },
+  {
+    "shortcut": "/alarmeresp",
+    "title": "Sinais de Alarme Respiratório",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: respiração muito rápida, costelas ou pescoço \"afundando\" ao respirar, lábios ou dedos roxos, dor no peito ao respirar ou cansaço extremo.",
+    "folder": "Sinais de alarme",
+    "icon": "😮‍💨"
+  },
+  {
+    "shortcut": "/alarmes",
+    "title": "Sinais de alarme – escolher (formulário)",
+    "text": "{formtoggle: name=Asma; default=no}Orientados sinais de alarme para procurar atendimento imediato: falta de ar que não melhora com a bombinha, precisar da bombinha antes de 4 horas, costelas ou pescoço afundando ao respirar, dificuldade para falar ou mamar, lábios ou unhas roxos, muito sono ou agitação. Se ocorrerem, procurar UPA ou SAMU 192.\n{endformtoggle}{formtoggle: name=Febre criança; default=no}Orientados sinais de alarme para procurar atendimento imediato: febre em bebê com menos de 3 meses, febre por mais de 3 dias, criança muito mole ou difícil de acordar mesmo sem febre, manchas roxas ou vermelhas que não somem ao apertar a pele, respiração rápida ou com esforço, convulsão, pescoço duro ou moleira estufada, vômitos repetidos ou recusa de líquidos, pouco xixi. Se ocorrerem, procurar UPA ou SAMU 192.\n{endformtoggle}{formtoggle: name=Diarreia; default=no}Orientados sinais de alarme para procurar atendimento imediato: boca muito seca, olhos fundos, muita sede ou não conseguir beber, pouco xixi ou fralda seca por mais de 6 horas, sangue nas fezes, vômitos que não deixam tomar o soro, criança muito mole ou irritada, febre alta. Se ocorrerem, procurar UPA ou a UBS.\n{endformtoggle}{formtoggle: name=IVAS/otite; default=no}Orientados sinais de alarme para procurar atendimento imediato: falta de ar ou respiração rápida, chiado no peito, febre por mais de 3 dias ou que volta depois de melhorar, dor de ouvido forte que não melhora com o remédio, inchaço ou vermelhidão atrás da orelha, dificuldade para engolir ou abrir a boca, pescoço duro, muito sono ou moleza. Se ocorrerem, procurar UPA ou a UBS.\n{endformtoggle}{formtoggle: name=Tórax; default=no}Orientados sinais de alarme para procurar atendimento imediato: dor ou aperto no peito forte ou que dura mais de 15 minutos, dor que vai para o braço, pescoço ou queixo, falta de ar, suor frio, desmaio ou tontura forte, coração muito acelerado ou falhando. Se ocorrerem, chamar SAMU 192 ou procurar UPA, sem dirigir.\n{endformtoggle}{formtoggle: name=Cefaleia; default=no}Orientados sinais de alarme para procurar atendimento imediato: dor de cabeça de repente e muito forte, a pior da vida, dor com febre e pescoço duro, fraqueza ou formigamento em um lado do corpo, boca torta, dificuldade para falar ou enxergar, confusão ou desmaio, convulsão, dor que piora a cada dia ou que acorda à noite com vômitos. Se ocorrerem, procurar UPA ou SAMU 192.\n{endformtoggle}{formtoggle: name=Abdome; default=no}Orientados sinais de alarme para procurar atendimento imediato: dor forte que não melhora com o remédio ou que vai piorando, barriga dura, vômitos que não param, vômito com sangue, fezes pretas ou com sangue, febre, tontura ou desmaio, pele ou olhos amarelos, parar de evacuar e de soltar gases. Se ocorrerem, procurar UPA ou SAMU 192.\n{endformtoggle}{formtoggle: name=ITU; default=no}Orientados sinais de alarme para procurar atendimento imediato: febre, calafrios, dor nas costas ou na lateral da barriga, vômitos que impedem tomar o remédio, confusão ou fraqueza intensa, falta de melhora após 48 horas de antibiótico. Se ocorrerem, procurar UPA ou a UBS.\n{endformtoggle}{formtoggle: name=HAS; default=no}Orientados sinais de alarme para procurar atendimento imediato: dor no peito, falta de ar, fraqueza ou dormência em um lado do corpo, boca torta, fala enrolada, dor de cabeça muito forte com vômitos, visão embaçada ou dupla, confusão, pressão acima de 18 por 12 junto com algum desses sintomas. Se ocorrerem, procurar UPA ou SAMU 192.\n{endformtoggle}{formtoggle: name=Dengue; default=no}Orientados sinais de alarme para procurar atendimento imediato: dor forte e contínua na barriga, vômitos que não param, tontura ao levantar, sangramento (pintinhas vermelhas na pele, sangue na gengiva ou no nariz), muito sono ou irritação. Reforçado beber bastante líquido.\n{endformtoggle}",
+    "folder": "Sinais de alarme",
+    "icon": "🔔"
+  },
+  {
+    "shortcut": "/alarmetce",
+    "title": "Sinais de Alarme TCE",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: sonolência fora do normal ou confusão, vômitos fortes, dor de cabeça muito forte, convulsão, sangramento pelo nariz ou ouvido, fraqueza em um lado do corpo.",
+    "folder": "Sinais de alarme",
+    "icon": "🤕"
+  },
+  {
+    "shortcut": "/alarmetorax",
+    "title": "Alarme – dor torácica",
+    "text": "Orientados sinais de alarme para procurar atendimento imediato: dor ou aperto no peito forte ou que dura mais de 15 minutos, dor que vai para o braço, pescoço ou queixo, falta de ar, suor frio, desmaio ou tontura forte, coração muito acelerado ou falhando{formtext: name=Outro sinal orientado; before=, }. Se ocorrerem, chamar SAMU 192 ou procurar UPA, sem dirigir.",
+    "folder": "Sinais de alarme",
+    "icon": "💔"
+  },
+  {
+    "shortcut": "/alerg",
+    "title": "Alergias",
+    "text": "{formmenu: name=Alergias; default=—; nega => Nega alergias medicamentosas; relata => Relata alergia a ___; before=; after=.}",
+    "folder": "Condutas",
+    "icon": "🚫"
+  },
+  {
+    "shortcut": "/ar",
+    "title": "Aparelho Respiratório",
+    "text": "AR: eupneico, MV presente bilateralmente, sem ruídos adventícios.",
+    "folder": "Exame físico",
+    "icon": "🫁"
+  },
+  {
+    "shortcut": "/ataptidao",
+    "title": "Aptidão física",
+    "text": "APTIDÃO FÍSICA\n\n{formtext: name=Nome do paciente; before=Paciente: }{formtext: name=CPF; before=, CPF ; after=.}\nRealizou nesta data {formmenu: name=Avaliação feita; consulta clínica; exame físico; exames complementares; multiple=yes}{formtext: name=Quais exames complementares; before= (; after=)}, sem achados que contraindiquem a prática de atividade física no momento.{formtoggle: name=Sem histórico cardiovascular (relato); default=no} Sem histórico de doença cardiovascular, segundo relato.{endformtoggle}\n{formmenu: name=Sistemas avaliados; cardiovascular; respiratório; musculoesquelético; metabólico; multiple=yes; before=Do ponto de vista ; after=, apresenta baixo risco.}\nPortanto, não há restrição, no momento, para atividades físicas de intensidade {formmenu: name=Intensidade; default=moderada; leve; leve a moderada; moderada; intensa}.{formmenu: name=Finalidade; default=—; academia; educação física escolar; esporte => prática de ___; before= Finalidade: ; after=.}{formtext: name=Validade; before= Validade: ; after=.}\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "🏃"
+  },
+  {
+    "shortcut": "/atescola",
+    "title": "Atestado – escola",
+    "text": "ATESTADO MÉDICO\n\nAtesto que {formtext: name=Nome do aluno}{formtext: name=Responsável; before=, acompanhado(a) por ; after=,} foi atendido(a) nesta data{formmenu: name=Afastamento escolar; default=—; com afastamento => e deve permanecer afastado(a) das atividades escolares por ___ dia(s), a partir desta data; sem afastamento => , sem necessidade de afastamento das atividades escolares; before= ; after=}.{formtext: name=Dispensa de educação física (dias); before= Dispensado(a) das aulas de educação física por ; after= dia(s).}{formtext: name=CID (só se o paciente autorizar); before=\nCID ; after=. O(a) paciente autoriza a inclusão do CID e assina abaixo.}\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "🎒"
+  },
+  {
+    "shortcut": "/atmatpre",
+    "title": "Licença-maternidade – antes do parto",
+    "text": "ATESTADO MÉDICO\n\n{note}CLT art. 392 §1º: o afastamento pode começar entre o 28º dia antes do parto e o parto.{endnote}Atesto, para os devidos fins de direito e início de licença-maternidade, que a Sra. {formtext: name=Nome da paciente} encontra-se em acompanhamento pré-natal, com idade gestacional atual de {formtext: name=IG (semanas e dias)} e data provável do parto (DPP) em {formtext: name=DPP}.\nVisando o bem-estar materno-fetal, solicito o seu afastamento das atividades laborais {formmenu: name=A partir de; default=a partir desta data; a partir de ___ => a partir de ___}, para início de sua licença-maternidade.{formtext: name=CID (só se a paciente autorizar); before=\nCID ; after=. A paciente concorda e permite a descrição acima e assina abaixo.}\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "🤰"
+  },
+  {
+    "shortcut": "/atpiscina",
+    "title": "Atestado – piscina",
+    "text": "ATESTADO PARA PISCINA\n\nAtesto que examinei {formtext: name=Nome do paciente} nesta data e, ao exame da pele, couro cabeludo, unhas e regiões interdigitais, não apresenta lesões sugestivas de doença infectocontagiosa no momento, podendo frequentar piscina{formtext: name=Local (clube/academia); before= (; after=)}.{formtext: name=Validade; before= Validade: ; after=.}\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "🏊"
+  },
+  {
+    "shortcut": "/attrab",
+    "title": "Atestado – afastamento do trabalho",
+    "text": "ATESTADO MÉDICO\n\nAtesto, para fins de afastamento das atividades laborais, que {formtext: name=Nome do paciente}{formtext: name=CPF; before=, CPF } foi atendido(a) nesta data{formtext: name=Horário do atendimento; before=, às }, necessitando de afastamento por {formtext: name=Dias de afastamento; default=1} dia(s), {formmenu: name=A partir de; default=a partir desta data; a partir de ___ => a partir de ___}.{formtext: name=CID (só se o paciente autorizar); before=\nCID ; after=. O(a) paciente autoriza a inclusão do CID e assina abaixo.}\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "💼"
+  },
+  {
+    "shortcut": "/avabd",
+    "title": "Avaliação – dor abdominal",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; PA e FC estáveis; sem defesa ou descompressão brusca dolorosa; abdome sem distensão; RHA presentes; sem vômitos persistentes; sem sangramento digestivo; afebril (aferido) => afebril (Tax aferida); sem atraso menstrual (relato) => sem atraso menstrual (segundo relato); aceita via oral; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=PA; before=PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}{formtext: name=Tax; before= | Tax ; after= °C}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/aval",
+    "title": "Avaliação – genérica",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formtext: name=Critérios de gravidade avaliados e ausentes; before=Sem critérios de gravidade: ; after=.}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avasma",
+    "title": "Avaliação – asma/sibilância",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; SatO2 ≥ 95% => SatO2 ≥ 95% em ar ambiente; sem tiragem => sem tiragem ou uso de musculatura acessória; fala frases completas; FR adequada para a idade; FC adequada para a idade; consciente, sem agitação => consciente e sem agitação ou sonolência; sem cianose; boa resposta ao broncodilatador => boa resposta ao broncodilatador nesta consulta; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=SatO2; before=SatO2 ; after=%}{formtext: name=FR; before= | FR ; after= irpm}{formtext: name=FC; before= | FC ; after= bpm}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avcef",
+    "title": "Avaliação – cefaleia",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; início não súbito; padrão semelhante às crises anteriores; sem febre ou rigidez de nuca; sem déficit neurológico focal; sem alteração de consciência; sem piora progressiva; não desencadeada por esforço ou tosse; não é cefaleia nova após os 50 anos; sem TCE recente; sem imunossupressão ou câncer; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=PA; before=PA ; after= mmHg}{formtext: name=Tax; before= | Tax ; after= °C}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avdiar",
+    "title": "Avaliação – diarreia/desidratação",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; sem sinais de desidratação => sem sinais de desidratação (Plano A); aceita líquidos por via oral; sem vômitos persistentes; sem sangue nas fezes; diurese preservada (relato) => diurese preservada (segundo relato); alerta; abdome sem distensão; diarreia há menos de 14 dias; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=Peso; before=Peso ; after= kg}{formtext: name=Tax; before= | Tax ; after= °C}{formtext: name=FC; before= | FC ; after= bpm}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avdm",
+    "title": "Avaliação – DM descompensado",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; consciente e sem confusão; hidratado; sem vômitos ou dor abdominal; sem taquipneia; sem sinais de infecção grave; aceita via oral; sem hipoglicemia grave recente; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=HGT; before=HGT ; after= mg/dL}{formtext: name=Cetonúria (fita); before= | cetonúria }{formtext: name=PA; before= | PA ; after= mmHg}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avfebre",
+    "title": "Avaliação – febre em criança",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; idade ≥ 3 meses; ativa e interativa; hidratada; enchimento capilar < 3 s; sem desconforto respiratório; sem petéquias ou púrpura; sem rigidez de nuca => sem rigidez de nuca ou abaulamento de fontanela; febre há menos de 5 dias; aceita líquidos; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=Tax; before=Tax ; after= °C}{formtext: name=FC; before= | FC ; after= bpm}{formtext: name=FR; before= | FR ; after= irpm}{formtext: name=SatO2; before= | SatO2 ; after=%}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avgest",
+    "title": "Avaliação – gestante com queixa",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; PA < 140x90; sem cefaleia, escotomas ou epigastralgia; sem sangramento vaginal; sem perda de líquido; movimentos fetais presentes (relato) => movimentos fetais presentes (segundo relato); BCF presentes; sem contrações regulares; afebril; sem edema súbito de face ou mãos; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=IG; before=IG ; after= semanas}{formtext: name=PA; before= | PA ; after= mmHg}{formtext: name=BCF; before= | BCF ; after= bpm}{formtext: name=AU; before= | AU ; after= cm}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avhas",
+    "title": "Avaliação – HAS descompensada",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; sem dor torácica; sem dispneia; sem déficit neurológico; sem confusão ou cefaleia intensa; sem alteração visual; multiple=yes; before=Sem sinais de lesão aguda de órgão-alvo: ; after=.}\n{formtext: name=PA 1ª; before=PA ; after= mmHg}{formtext: name=PA 2ª; before= | PA após repouso ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avitu",
+    "title": "Avaliação – ITU",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; afebril (aferido) => afebril (Tax aferida); sem dor lombar; Giordano negativo; sem náuseas ou vômitos; aceita via oral; sem gestação conhecida; PA e FC estáveis; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=Tax; before=Tax ; after= °C}{formtext: name=PA; before= | PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avivas",
+    "title": "Avaliação – IVAS/otite",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; sem desconforto respiratório; SatO2 ≥ 95%; FR adequada para a idade; sem estridor em repouso; sem sinais de mastoidite => sem dor ou abaulamento retroauricular; sem trismo => sem trismo ou abaulamento periamigdaliano; sem rigidez de nuca; aceita líquidos; BEG; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=Tax; before=Tax ; after= °C}{formtext: name=FR; before= | FR ; after= irpm}{formtext: name=SatO2; before= | SatO2 ; after=%}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avlomb",
+    "title": "Avaliação – lombalgia",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; sem déficit motor em MMII; sem alteração esfincteriana ou anestesia em sela; sem febre; sem perda de peso não intencional; sem trauma significativo recente; sem história de câncer; dor mecânica, melhora com repouso; não é primeiro episódio após os 50 anos; sem uso crônico de corticoide ou imunossupressão; multiple=yes; before=Sem critérios de gravidade: ; after=.}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avmental",
+    "title": "Avaliação – saúde mental com risco",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; sem plano ou intenção suicida atual; sem tentativa recente; sem acesso relatado a meios letais; rede de apoio presente; sem sintomas psicóticos; sem agitação ou heteroagressividade; juízo crítico preservado; aceita plano de segurança e seguimento; sem intoxicação aguda; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=Escala (ex.: PHQ-9); before=Escala: }",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/avtorax",
+    "title": "Avaliação – dor torácica",
+    "text": "{formtext: name=Hipótese; before=Hipótese: ; after=.}\n{formmenu: name=Sem critérios de gravidade; PA e FC estáveis; SatO2 ≥ 95%; sem dispneia; sem sudorese ou palidez; dor reprodutível à palpação; dor sem relação com esforço; pulsos e PA simétricos nos MMSS; ECG sem alterações isquêmicas agudas => ECG realizado nesta consulta, sem alterações isquêmicas agudas; multiple=yes; before=Sem critérios de gravidade: ; after=.}\n{formtext: name=PA; before=PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}{formtext: name=SatO2; before= | SatO2 ; after=%}",
+    "folder": "Avaliação",
+    "icon": "🧭"
+  },
+  {
+    "shortcut": "/cdcron",
+    "title": "Conduta crônicos",
+    "text": "CD:{formmenu: name=Prescrição; default=—; mantida; ajustada (ver receita); before= prescrição ; after=.}{formtoggle: name=Reforçado estilo de vida; default=no} Reforçadas mudanças de estilo de vida.{endformtoggle}{formtoggle: name=Não alterar doses; default=no} Orientado a não alterar doses por conta própria.{endformtoggle}{formtext: name=Exames solicitados; before= Solicitados: ; after=.}{formtext: name=Encaminhamento; before= Encaminhado a ; after=.}",
+    "folder": "Condutas",
+    "icon": "💊"
+  },
+  {
+    "shortcut": "/cdpsi",
+    "title": "Conduta psiquiátrica",
+    "text": "CD: {formmenu: name=Decisão; default=—; mantido esquema atual => Decisão compartilhada de manter esquema atual após discussão de riscos e benefícios; ajustado esquema => Decisão compartilhada de ajustar esquema (ver receita) após discussão de riscos e benefícios; after=.} Orientado a não alterar dose nem suspender por conta própria e a evitar álcool. Explicados os sinais de alarme (piora do humor, pensamentos de morte, agitação, tremores/rigidez, sonolência excessiva ou confusão). Se surgirem, procurar UPA/SAMU 192, CVV 188 ou CAPS.",
+    "folder": "Condutas",
+    "icon": "🧠"
+  },
+  {
+    "shortcut": "/crianca",
+    "title": "Geral Criança",
+    "text": "Ao exame: BEG, alerta, ativo e interativo, corado, hidratado.",
+    "folder": "Exame físico",
+    "icon": "🧒"
+  },
+  {
+    "shortcut": "/cronico",
+    "title": "/cronico",
+    "text": "Paciente em consulta de acompanhamento de doenças crônicas.\n\nExame Físico: BEG, LOTE, corado, hidratado, acianótico, anictérico e afebril.\nAparelho Cardiovascular: RCR em 2T, BNF, não escuto sopro\nPA:\nFC:\n\nHD:\n\nCD:  Reiteradas as intervenções de estilo de vida: alimentação saudável e prática de exercícios físicos respeitando os limites individuais. A prescrição medicamentosa permanece inalterada, com orientação explícita sobre os riscos de automodificação das doses. ",
+    "folder": "Prontuário Modelo",
+    "icon": "📝"
+  },
+  {
+    "shortcut": "/declcomp",
+    "title": "Declaração de comparecimento",
+    "text": "DECLARAÇÃO DE COMPARECIMENTO\n\n{note}Comparecimento não é atestado de afastamento.{endnote}Declaro que {formtext: name=Nome}{formtext: name=CPF; before=, CPF } compareceu a esta unidade nesta data{formtext: name=Das (hora); before=, das }{formtext: name=Às (hora); before= às }, {formmenu: name=Motivo; default=para consulta médica; para consulta médica; para realização de exame ou procedimento; como acompanhante => como acompanhante de ___; outro => para ___}.\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "🕒"
+  },
+  {
+    "shortcut": "/declmatpos",
+    "title": "Licença-maternidade – parto já ocorrido",
+    "text": "DECLARAÇÃO MÉDICA\n\nDeclaro, a pedido e para fins de licença-maternidade, que a Sra. {formtext: name=Nome da paciente}{formtext: name=CPF da paciente; before=, CPF }, está em acompanhamento neste serviço, onde realizou pré-natal.\nConforme documento apresentado nesta data, {formmenu: name=Documento; default=—; DNV => Declaração de Nascido Vivo nº ___; Certidão => Certidão de Nascimento matrícula ___}{formtext: name=Emitido por; before=, emitido por }, o parto ocorreu em {formtext: name=Data do parto}.{formtext: name=CID (opcional); before= CID ; after=.}\nEsta declaração se baseia exclusivamente no documento acima. Este profissional não assistiu ao parto e não examinou a paciente nesta data. Ela não substitui o documento original de nascimento.\nA licença-maternidade começa na data do parto, salvo se já tiver sido iniciada antes.\n{formtext: name=Apresentado por (nome); before=Documentos apresentados por }{formmenu: name=Vínculo; default=—; cônjuge; mãe; pai; outro => ___; before= (; after=)}{formtext: name=CPF de quem apresentou; before=, CPF ; after=, que declara serem verdadeiros e assina abaixo:}\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "👶"
+  },
+  {
+    "shortcut": "/eem",
+    "title": "Estado mental",
+    "text": "EEM: autocuidado preservado, colaborativo, vígil, orientado, humor eutímico, afeto congruente, pensamento lógico e coerente, sem alterações de sensopercepção, juízo crítico preservado.",
+    "folder": "Exame físico",
+    "icon": "💭"
+  },
+  {
+    "shortcut": "/exame",
+    "title": "Exame físico por sistemas (formulário)",
+    "text": "{formtoggle: name=Geral; default=no}{formtext: name=Geral; default=BEG, LOTE, corado, hidratado, acianótico, anictérico; before=Ao exame: ; after=.}\n{endformtoggle}{formtoggle: name=Oroscopia; default=no}{formtext: name=Oroscopia; default=mucosas úmidas, orofaringe sem hiperemia, amígdalas sem hipertrofia ou exsudato; before=Oroscopia: ; after=.}\n{endformtoggle}{formtoggle: name=Otoscopia; default=no}{formtext: name=Otoscopia; default=CAE livres, MT íntegras, translúcidas e com reflexo luminoso bilateralmente; before=Otoscopia: ; after=.}\n{endformtoggle}{formtoggle: name=Pescoço; default=no}{formtext: name=Pescoço; default=sem linfonodomegalias palpáveis, tireoide sem alterações à palpação; before=Pescoço: ; after=.}\n{endformtoggle}{formtoggle: name=ACV; default=no}{formtext: name=ACV; default=RCR 2T, BNF, sem sopros; before=ACV: ; after=.}\n{endformtoggle}{formtoggle: name=AR; default=no}{formtext: name=AR; default=eupneico, MV presente bilateralmente, sem ruídos adventícios; before=AR: ; after=.}\n{endformtoggle}{formtoggle: name=Abdome; default=no}{formtext: name=Abdome; default=flácido, RHA presentes, indolor à palpação, sem massas ou visceromegalias palpáveis; before=Abdome: ; after=.}\n{endformtoggle}{formtoggle: name=MMII; default=no}{formtext: name=MMII; default=sem edema, panturrilhas livres, pulsos pediosos palpáveis e simétricos; before=MMII: ; after=.}\n{endformtoggle}{formtoggle: name=Pele; default=no}{formtext: name=Pele; default=sem exantemas, petéquias ou lesões agudas; before=Pele: ; after=.}\n{endformtoggle}{formtoggle: name=Neuro; default=no}{formtext: name=Neuro; default=Glasgow 15, pupilas isocóricas e fotorreagentes, força preservada e simétrica nos 4 membros, marcha sem alterações; before=Neuro: ; after=.}\n{endformtoggle}",
+    "folder": "Formulários",
+    "icon": "🩺"
+  },
+  {
+    "shortcut": "/exapres",
+    "title": "Exame apresentado",
+    "text": "Conforme exame apresentado{formtext: name=Exame; before= (; after=)}{formtext: name=Data do exame; before=, datado de }{formtext: name=Local; before=, realizado em }: {formparagraph: name=Resultado; after=.}",
+    "folder": "Registros",
+    "icon": "🔬"
+  },
+  {
+    "shortcut": "/fecha",
+    "title": "Fechamento",
+    "text": "Explicados hipótese, tratamento e sinais de alarme. {formmenu: name=Quem refere compreensão; default=Paciente; Responsável; Paciente e responsável; after= refere compreensão.}{formtext: name=Retorno em (prazo); before= Retorno em ; after= ou antes, se piora.}\n{formtext: name=Acompanhante (nome/vínculo); before=Acompanhante: }{formtext: name=Material entregue; before= | Entregue: }",
+    "folder": "Condutas",
+    "icon": "✅"
+  },
+  {
+    "shortcut": "/geca",
+    "title": "GECA",
+    "text": "Avaliação de hidratação: alerta, olhos sem encovamento, boca e língua úmidas, sinal da prega desaparece rapidamente, enchimento capilar normal. Sem sinais de desidratação ao exame.",
+    "folder": "Exame físico",
+    "icon": "💧"
+  },
+  {
+    "shortcut": "/geral",
+    "title": "Geral Adulto",
+    "text": "Ao exame: BEG, LOTE, corado, hidratado, acianótico, anictérico.",
+    "folder": "Exame físico",
+    "icon": "🧍"
+  },
+  {
+    "shortcut": "/lomb",
+    "title": "Coluna Lombar",
+    "text": "Coluna lombar: sem deformidades, sem dor à palpação, Lasègue negativo bilateralmente.",
+    "folder": "Exame físico",
+    "icon": "🦴"
+  },
+  {
+    "shortcut": "/mev",
+    "title": "Estilo de vida",
+    "text": "Estimulada mudança do estilo de vida, explicada como: comer menos açúcar, doces, massas e sal; comer mais frutas, verduras e grãos; beber bastante água; atividade física regular dentro do limite do paciente; sono adequado.",
+    "folder": "Condutas",
+    "icon": "🥗"
+  },
+  {
+    "shortcut": "/mmii",
+    "title": "Membros inferiores",
+    "text": "MMII: sem edema, panturrilhas livres, pulsos pediosos palpáveis e simétricos.",
+    "folder": "Exame físico",
+    "icon": "🦵"
+  },
+  {
+    "shortcut": "/neuro",
+    "title": "Neurológico",
+    "text": "Neuro: Glasgow 15, pupilas isocóricas e fotorreagentes, força preservada e simétrica nos 4 membros, marcha sem alterações.",
+    "folder": "Exame físico",
+    "icon": "⚡"
+  },
+  {
+    "shortcut": "/oro",
+    "title": "Oroscopia",
+    "text": "Oroscopia: mucosas úmidas, orofaringe sem hiperemia, amígdalas sem hipertrofia ou exsudato.",
+    "folder": "Exame físico",
+    "icon": "👄"
+  },
+  {
+    "shortcut": "/oto",
+    "title": "Otoscopia",
+    "text": "Otoscopia: CAE livres, MT íntegras, translúcidas e com reflexo luminoso bilateralmente.",
+    "folder": "Exame físico",
+    "icon": "👂"
+  },
+  {
+    "shortcut": "/pedcdpsi",
+    "title": "Conduta psiquiátrica – criança",
+    "text": "CD: {formmenu: name=Decisão; default=—; mantido esquema atual => Decisão compartilhada com o responsável e a criança de manter esquema atual; ajustado esquema => Decisão compartilhada com o responsável e a criança de ajustar esquema (ver receita); after=.} Orientado o responsável a administrar e supervisionar a medicação, não alterar dose nem suspender por conta própria e guardar os remédios fora do alcance de crianças. Explicados os sinais de alarme (pensamentos de morte, autolesão, agitação intensa, sonolência excessiva ou mudança brusca de comportamento); se surgirem, procurar UPA/SAMU 192, CAPSi ou CVV 188. Retorno conforme agendamento ou antes, se necessário.",
+    "folder": "Psiquiatria",
+    "icon": "📋"
+  },
+  {
+    "shortcut": "/pedeem",
+    "title": "Estado mental – criança",
+    "text": "EEM: criança em bom estado geral, colaborativa, interage com o examinador e com o acompanhante, contato visual adequado, humor eutímico, afeto congruente, linguagem adequada para a idade, pensamento organizado, sem alterações de sensopercepção, atividade motora adequada.",
+    "folder": "Psiquiatria",
+    "icon": "💭"
+  },
+  {
+    "shortcut": "/pediab",
+    "title": "Pé diabético",
+    "text": "Pés: pele íntegra, sem lesões ou calosidades, pulsos pediosos presentes, sensibilidade protetora preservada ao monofilamento bilateralmente.",
+    "folder": "Exame físico",
+    "icon": "🦶"
+  },
+  {
+    "shortcut": "/pedpsi",
+    "title": "Anamnese retorno psiquiátrico – criança",
+    "text": "Criança/adolescente em acompanhamento regular neste serviço por {formtext: name=Quadro; default=transtorno mental} em uso de psicofármacos, acompanhada por {formtext: name=Acompanhante (vínculo); default=responsável}. Segundo relato do responsável, mantém estabilidade dos sintomas, com sono, apetite e rotina preservados, sem prejuízo escolar novo. Boa adesão, com administração supervisionada pelo responsável. Nega efeitos adversos. Questionados ativamente, negam ideação suicida, autolesão e auto/heteroagressividade.",
+    "folder": "Psiquiatria",
+    "icon": "🧸"
+  },
+  {
+    "shortcut": "/pedrenova",
+    "title": "Retorno psiquiátrico – criança (formulário)",
+    "text": "Retorno de criança/adolescente para renovação de tratamento{formtext: name=Quadro; before= de }{formtext: name=Idade; before=, ; after= anos}. {formtext: name=Acompanhante (vínculo); before= Acompanhante: ; after=.}{formparagraph: name=Fala do responsável (o que mudou); before= Responsável relata: \"; after=\".}{formparagraph: name=Fala da criança; before= A criança relata: \"; after=\".}\n{formmenu: name=Escola; default=—; rendimento estável; melhora do rendimento; queda do rendimento; queixas de comportamento; before=Escola: ; after=. }{formmenu: name=Sono; default=—; preservado; alterado; before=Sono ; after=. }{formmenu: name=Apetite; default=—; preservado; reduzido; aumentado; before=Apetite ; after=. }{formmenu: name=Socialização; default=—; preservada; prejudicada; before=Socialização ; after=. }{formtext: name=Telas (horas/dia); before=Telas: ; after= h/dia. }\n{formmenu: name=Adesão; default=—; regular, supervisionada pelo responsável; irregular; before=Adesão ; after=. }{formmenu: name=Efeitos adversos; default=—; nega; relata; before=Efeitos adversos: ; after=. }{formparagraph: name=Quais efeitos adversos; before=Quais: ; after=. }\n{formmenu: name=Ideação/autolesão; default=—; nega; relata; before=Questionados ativamente sobre ideação suicida, autolesão e auto/heteroagressividade: ; after=. }{formmenu: name=Conversa a sós (adolescente); default=—; realizada; não realizada; before=Conversa a sós com o adolescente: ; after=. }{formmenu: name=Substâncias (adolescente); default=—; nega; relata; before=Álcool/substâncias: ; after=.}\n{formtext: name=Peso; before=Peso ; after= kg}{formtext: name=Estatura; before= | Estatura ; after= cm}{formtext: name=PA; before= | PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}\n{formparagraph: name=Medicações; before=Medicações em uso: }\n{formmenu: name=EEM; default=—; sem alterações ao exame => colaborativa, interage com o examinador, humor eutímico, afeto congruente, linguagem adequada para a idade, pensamento organizado, sem alterações de sensopercepção; alterado => ___; before=EEM: }\n{formtext: name=HD; before=HD: }\nCD: {formmenu: name=Conduta; default=—; mantido esquema atual => Em decisão compartilhada com o responsável, mantido esquema atual; ajustado esquema (ver medicações) => Em decisão compartilhada com o responsável, ajustado esquema (ver medicações); after=.}{formtext: name=Orientação específica desta consulta; before= ; after=.} Orientado o responsável a supervisionar a medicação, não alterar dose por conta própria e guardar os remédios fora do alcance. Sinais de alarme explicados (pensamentos de morte, autolesão, agitação intensa, sonolência excessiva); se surgirem, procurar UPA/SAMU 192, CAPSi ou CVV 188. Retorno {formtext: name=Retorno; default=conforme agendamento} ou antes, se necessário.",
+    "folder": "Psiquiatria",
+    "icon": "🧸"
+  },
+  {
+    "shortcut": "/pele",
+    "title": "Pele",
+    "text": "Pele: sem exantemas, petéquias ou lesões agudas.",
+    "folder": "Exame físico",
+    "icon": "✋"
+  },
+  {
+    "shortcut": "/pesc",
+    "title": "Pescoço",
+    "text": "Pescoço: sem linfonodomegalias palpáveis, tireoide sem alterações à palpação.",
+    "folder": "Exame físico",
+    "icon": "🧣"
+  },
+  {
+    "shortcut": "/psi",
+    "title": "Controle psiquiátrico (curto)",
+    "text": "Retorno em acompanhamento{formtext: name=Quadro; before= de }.{formparagraph: name=Fala do paciente}\n{formmenu: name=Sono; default=—; preservado; alterado; before=Sono ; after=. }{formmenu: name=Apetite; default=—; preservado; alterado; before=Apetite ; after=. }{formmenu: name=Adesão; default=—; regular; irregular; before=Adesão ; after=. }{formmenu: name=Efeitos adversos; default=—; nega; relata => relata ___; before=Efeitos adversos: ; after=. }{formmenu: name=Álcool/substâncias; default=—; nega; relata => relata ___; before=Álcool/substâncias: ; after=. }{formmenu: name=Ideação; default=—; nega; relata => relata ___; before=Questionado ativamente sobre ideação suicida e auto/heteroagressividade: ; after=.}",
+    "folder": "Psiquiatria",
+    "icon": "🧠"
+  },
+  {
+    "shortcut": "/recusa",
+    "title": "Recusa",
+    "text": "{formmenu: name=Quem; default=Orientado(a); Responsável => Orientado(a) o(a) responsável; after= }sobre indicação de {formtext: name=Conduta indicada} e riscos de não realizar{formtext: name=Riscos explicados; before= (; after=)}. Opta por não realizar nesta data.{formtext: name=Motivo referido; before= Motivo referido: ; after=.} Mantida disponibilidade para reavaliação.{formtoggle: name=Termo de recusa assinado; default=no} Assinado termo de recusa.{endformtoggle}",
+    "folder": "Condutas",
+    "icon": "✋"
+  },
+  {
+    "shortcut": "/relato",
+    "title": "Relato de terceiro",
+    "text": "{formmenu: name=Fonte; default=—; mãe => da mãe; pai => do pai; responsável => do(a) responsável; cuidador(a) => do(a) cuidador(a); acompanhante => do(a) acompanhante; ACS => do(a) ACS; outro => de ___; before=Segundo relato ; after=: }{formparagraph: name=Relato; before=\"; after=\".}",
+    "folder": "Registros",
+    "icon": "💬"
+  },
+  {
+    "shortcut": "/relmed",
+    "title": "Relatório médico – acompanhamento",
+    "text": "RELATÓRIO MÉDICO\n\nRelato, a pedido do(a) paciente, para os devidos fins, que {formtext: name=Nome do paciente}{formtext: name=CPF; before=, CPF }, encontra-se em acompanhamento regular neste serviço{formtext: name=Diagnóstico/CID (só se o paciente autorizar); before=, em tratamento para }{formtoggle: name=Em uso de medicações; default=no}, com uso regular de medicações{endformtoggle} e em seguimento clínico.\nEste relatório destina-se exclusivamente à comprovação de acompanhamento médico.{formtext: name=Diagnóstico/CID (só se o paciente autorizar); before=\nO(a) paciente declara, mediante assinatura abaixo, estar ciente e de acordo com a inclusão do diagnóstico ; after= e das informações acima descritas.}\n\n{formtext: name=Local; default=Araucária}, {time: DD/MM/YYYY}.\n\n______________________________\nAssinatura e carimbo do médico",
+    "folder": "Atestados",
+    "icon": "📄"
+  },
+  {
+    "shortcut": "/renovapsi",
+    "title": "Retorno psiquiátrico (formulário)",
+    "text": "Retorno para renovação de tratamento{formtext: name=Quadro; before= de }.{formparagraph: name=Fala do paciente (o que mudou); before= Desde a última consulta, relata: \"; after=\".}\n{formmenu: name=Sono; default=—; preservado; alterado; before=Sono ; after=. }{formmenu: name=Apetite; default=—; preservado; alterado; before=Apetite ; after=. }{formmenu: name=Rotina; default=—; preservada; prejudicada; before=Rotina/trabalho ; after=. }{formmenu: name=Adesão; default=—; regular; irregular; before=Adesão ; after=. }{formmenu: name=Efeitos adversos; default=—; nega; relata; before=Efeitos adversos: ; after=. }{formmenu: name=Álcool; default=—; nega; relata; before=Álcool/substâncias: ; after=. }{formmenu: name=Ideação; default=—; nega; relata; before=Questionado ativamente sobre ideação suicida e auto/heteroagressividade: ; after=.}\n{formparagraph: name=Detalhes do que foi relatado; before=Detalhes: }\n{formtext: name=PHQ-9; before=PHQ-9: }{formtext: name=GAD-7; before= | GAD-7: }\n{formtext: name=PA; before=PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}{formtext: name=Peso; before= | Peso ; after= kg}\n{formparagraph: name=Medicações; before=Medicações em uso: }\n{formmenu: name=EEM; default=—; sem alterações ao exame => vígil, orientado, humor eutímico, afeto congruente, pensamento lógico e coerente, sem alterações de sensopercepção, juízo crítico preservado; alterado => ___; before=EEM: }\n{formtext: name=HD; before=HD: }\nCD: {formmenu: name=Conduta; default=—; mantido esquema atual => Em decisão compartilhada, mantido esquema atual; ajustado esquema (ver medicações) => Em decisão compartilhada, ajustado esquema (ver medicações); after=.}{formtext: name=Orientação específica desta consulta; before= ; after=.} Orientado a não alterar dose por conta própria e evitar álcool. Sinais de alarme explicados (piora do humor, pensamentos de morte, agitação, sonolência excessiva); se surgirem, procurar UPA/SAMU 192, CVV 188 ou CAPS. Retorno {formtext: name=Retorno; default=conforme agendamento} ou antes, se necessário.",
+    "folder": "Psiquiatria",
+    "icon": "🧩"
+  },
+  {
+    "shortcut": "/rotina",
+    "title": "Consulta de crônicos",
+    "text": "Consulta de rotina para acompanhamento{formmenu: name=Comorbidades; HAS; DM2; dislipidemia; hipotireoidismo; obesidade; asma/DPOC; multiple=yes; before= de }{formtext: name=Outra comorbidade; before=, }.{formtext: name=Fala do paciente; before= Relata: \"; after=\".}{formmenu: name=Adesão; default=—; regular; irregular; before= Adesão ; after=.}{formmenu: name=Efeitos adversos; default=—; nega; relata; before= Efeitos adversos: ; after=.}\n{formparagraph: name=Medicações; before=Medicações em uso: }\n{formmenu: name=Alergias; default=—; nega alergias medicamentosas; relata; before=Alergias: }\nAo exame:{formmenu: name=Geral; default=—; BEG, LOTE; REG => REG, ___; before= }{formtext: name=PA; before= | PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}{formtext: name=Peso; before= | Peso ; after= kg}{formtext: name=HGT; before= | HGT ; after= mg/dL}\n{formtext: name=Exames revisados; before=Exames: }\nHD: {cursor}",
+    "folder": "Formulários",
+    "icon": "🩺"
+  },
+  {
+    "shortcut": "/semnet",
+    "title": "Atendimento sem sistema",
+    "text": "Atendimento registrado em prontuário externo em {time: DD/MM/YYYY} por indisponibilidade do sistema IPM. Sem acesso ao histórico eletrônico, agendamentos, encaminhamentos ou solicitação de exames. Paciente atendido com os recursos disponíveis e orientado a retornar quando o sistema for restabelecido, se necessário. Registro a ser transcrito para o prontuário eletrônico.",
+    "folder": "Registros",
+    "icon": "📴"
+  },
+  {
+    "shortcut": "/sv",
+    "title": "Sinais vitais (formulário)",
+    "text": "{formtext: name=PA; before=PA ; after= mmHg}{formtext: name=FC; before= | FC ; after= bpm}{formtext: name=FR; before= | FR ; after= irpm}{formtext: name=Tax; before= | Tax ; after= °C}{formtext: name=SatO2; before= | SatO2 ; after=%}{formtext: name=Peso; before= | Peso ; after= kg}",
+    "folder": "Formulários",
+    "icon": "🌡️"
+  }
+]

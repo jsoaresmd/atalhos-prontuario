@@ -338,13 +338,18 @@ print('alteradas', len(MUDOU))
 sc = [x['shortcut'] for x in ALL]
 dup = [s for s in set(sc) if sc.count(s) > 1]
 conf = [(a, b) for a in sc for b in sc if a != b and b.startswith(a)]
-src = open('/home/claude/atalhos-prontuario/defaults.js').read()
-others = [s['shortcut'] for s in json.loads(src[src.index('['):src.rindex(']') + 1]) if not s['shortcut'].startswith('/rx')]
+# atalhos do Jairo (não receitas): fonte = dados/atalhos-biblioteca.json
+ATALHOS = json.load(open('/home/claude/atalhos-biblioteca.json'))
+for x in ATALHOS:
+    assert set(x) >= {'shortcut', 'title', 'text', 'folder', 'icon'}, x['shortcut']
+others = [x['shortcut'] for x in ATALHOS]
+dup = [s for s in set(sc + others) if (sc + others).count(s) > 1]
 conf2 = [(a, b) for a in sc + others for b in sc + others if a != b and b.startswith(a)]
 print('novas', len(R), 'total', len(ALL), 'dup', dup, 'conflitos', conf2)
 for x in ALL:
     assert ';' not in re.sub(r'\{[^}]*\}', '', x['text']) or True
-lib = [{k: v for k, v in x.items() if k != 'review'} for x in ALL]
+lib = [{k: x[k] for k in ('shortcut', 'title', 'text', 'folder', 'icon')} for x in ATALHOS] + [{k: v for k, v in x.items() if k != 'review'} for x in ALL]
+print('biblioteca: atalhos', len(ATALHOS), '+ receitas', len(ALL), '=', len(lib))
 open('/home/claude/atalhos-prontuario/biblioteca.js', 'w').write('var ATALHOS_BIBLIOTECA = ' + json.dumps(lib, ensure_ascii=False) + ';\nself.ATALHOS_BIBLIOTECA = ATALHOS_BIBLIOTECA;\n')
 with open('/home/claude/conferencia-receitas-novas.csv', 'w', newline='', encoding='utf-8-sig') as f:
     w = csv.writer(f, delimiter=';')
