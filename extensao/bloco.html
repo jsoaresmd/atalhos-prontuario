@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloco de consulta – Atalhos de Prontuário</title>
+<link rel="stylesheet" href="bloco.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">📝</div>
+    <div>
+      <div class="name">Bloco de consulta</div>
+      <div class="tag" id="status">Escreva e use seus atalhos aqui</div>
+    </div>
+  </div>
+  <button class="link" id="opts" title="Abrir a tela de atalhos">⚙️ Atalhos</button>
+</header>
+
+<main class="paper">
+  <textarea id="txt" spellcheck="true" placeholder="Escreva a consulta aqui.&#10;&#10;Os atalhos funcionam normalmente: digite /ar, /sv, /renovapsi…&#10;&#10;No fim, clique em “Copiar e limpar” e cole no prontuário (Ctrl+V)."></textarea>
+</main>
+
+<footer class="bar">
+  <span class="count" id="count">0 caracteres</span>
+  <div class="btns">
+    <button class="btn ghost" id="clear" title="Apagar tudo sem copiar">🗑️ Limpar</button>
+    <button class="btn" id="copy" title="Copiar sem apagar">Copiar</button>
+    <button class="btn primary big" id="copyclear" title="Ctrl+Shift+Enter">📋 Copiar e limpar</button>
+  </div>
+</footer>
+
+<div class="toast" id="toast" hidden>
+  <span id="toast-msg"></span>
+  <button class="undo" id="undo" hidden>Desfazer</button>
+</div>
+
+<script src="engine.js"></script>
+<script src="biblioteca.js"></script>
+<script src="content.js"></script>
+<script src="bloco.js"></script>
+</body>
+</html>

@@ -6,8 +6,8 @@ _Atualizado em 14/12/2026._
 | Item | Valor |
 |---|---|
 | Nome | Atalhos de Prontuário |
-| Versão atual do código | **1.7.0** |
-| Última versão publicada na loja | 1.5.1 (1.5.2 pode ter sido enviada; 1.7.0 a enviar) |
+| Versão atual do código | **1.8.0** |
+| Última versão publicada na loja | 1.5.1 (1.5.2 pode ter sido enviada; 1.8.0 a enviar) |
 | ID na Chrome Web Store | `olcakfhadkonifboppoibagfjfnepibl` |
 | Conferir versão instalada | `chrome-extension://olcakfhadkonifboppoibagfjfnepibl/manifest.json` |
 | Visibilidade | **Não listada** (não aparece na busca da loja; instala quem tiver o link) |
@@ -17,6 +17,7 @@ _Atualizado em 14/12/2026._
 | Onde é usada | IPM (prontuário web da UBSF, com iframes e editor rico), iClinic (prescrição em texto livre), Google Keep e qualquer site; Google Docs a partir da 1.5.2 |
 
 ## O que já funciona
+- **Bloco de consulta** (1.8.0): janela própria aberta pelo ícone da extensão, por Ctrl+Shift+Y ou pelo botão 📝 na tela de atalhos. Escreve a consulta com atalhos e "📋 Copiar e limpar" (Ctrl+Shift+Enter) copia tudo e apaga, para colar em prontuário que não é página web. Rascunho guardado só no computador (chrome.storage.local), apagado ao copiar e limpar; "Desfazer" por 8 s.
 - Expansão de atalhos em textarea, input, contenteditable, iframes (inclusive reescritos com document.write) e editores em design mode (IPM).
 - Google Docs (1.5.2): modo próprio para o editor em canvas. Testado em imitação; **falta confirmar no Docs real**.
 - Formulários: caixa de texto, parágrafo, menu (simples e múltiplo, com rótulo → texto e "pede descrição"), liga/desliga, data, cursor, nota.
@@ -34,7 +35,7 @@ _Atualizado em 14/12/2026._
 - Atalhos do padrão antigo que ele tinha apagado e ficaram fora: /alarmegeral, /alarmeped, /ret, /teste.
 
 ## Pendências
-1. Enviar o zip 1.7.0 à loja e testar no Google Docs real (atalho simples, atalho com formulário, cancelar com Esc).
+1. Enviar o zip 1.8.0 à loja e testar no Google Docs real (atalho simples, atalho com formulário, cancelar com Esc).
 2. Jairo conferir as planilhas de receitas (conferencia-receitas-novas.csv, 222 linhas; receitas-2-meses-alteracoes.csv) e mandar correções.
 3. Conferir na Portaria 344 vigente as notas de receituário (C1, B1, A3) de cada controlado.
 

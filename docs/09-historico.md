@@ -18,6 +18,7 @@
 | 1.5.2 | Suporte ao Google Docs (editor em canvas): apaga o atalho com Backspace simulado e insere como colagem |
 | 1.5.2 (main) | /alarmecovid e 4 atalhos de psiquiatria infantil |
 | 1.7.0 | Todos os atalhos do Jairo (92) entram na biblioteca embutida (fonte: dados/atalhos-biblioteca.json); defaults.js vazio; Google Docs incluído. Número acima de 1.6.0 porque o Jairo relatou estar com "1.60" |
+| 1.8.0 | Bloco de consulta (escrever com atalhos e copiar para prontuário fora do navegador); ícone da extensão abre o Bloco |
 
 ## Pedidos de conteúdo já atendidos
 - /oto com escolha por orelha (normal, cerume impactado, alterada com descrição, sem resposta).

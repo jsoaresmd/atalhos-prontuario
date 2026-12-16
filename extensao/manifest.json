@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Atalhos de Prontuário",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Digite um atalho (ex.: /ar) e ele vira o texto pronto. Formulários com campos e menus. Feito para prontuário médico.",
   "permissions": [
     "storage"
@@ -10,7 +10,7 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "Atalhos de Prontuário – gerenciar",
+    "default_title": "Atalhos de Prontuário – Bloco de consulta",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
@@ -38,5 +38,14 @@
     "32": "icons/icon32.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Abrir o Bloco de consulta"
+    }
   }
 }

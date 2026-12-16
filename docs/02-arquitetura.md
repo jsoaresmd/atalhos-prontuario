@@ -9,7 +9,8 @@
 | `content.js` | Escuta digitação, detecta atalho, expande, abre formulário, insere. |
 | `defaults.js` | `DEFAULT_SNIPPETS`: vazio desde 1.7.0 (tudo está na biblioteca). |
 | `options.html/.css/.js` | Tela de gerenciamento. |
-| `background.js` | Abre a tela de opções na instalação e ao clicar no ícone. |
+| `background.js` | Abre a tela de opções na instalação. Clique no ícone / Ctrl+Shift+Y (`commands._execute_action`) / mensagem `{abrirBloco:true}` abrem o Bloco de consulta em janela popup única (id em `storage.session`). |
+| `bloco.html/.css/.js` | Bloco de consulta: textarea com engine.js + biblioteca.js + content.js carregados como scripts normais (content scripts não rodam em páginas da extensão). Rascunho em `chrome.storage.local` (`bloco:texto`). Sem permissão de clipboard: usa `navigator.clipboard.writeText` no clique. |
 
 ## Armazenamento (chrome.storage.sync)
 - Limites: ~100 KB no total (QUOTA_BYTES 102400), ~8 KB por item, 512 itens. Por isso as receitas ficam no código (biblioteca), não na conta.

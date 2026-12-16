@@ -24,6 +24,8 @@ Se /home/claude/atalhos-prontuario já existir como pasta comum, apagar ou renom
 | empty.py, empty_ped.py | Campos vazios somem (/sv, /oto, /rotina, /renovapsi, /rxamox, pediátricos) |
 | dup.py | Duas cópias instaladas → expansão única |
 | reset.py | Apagar tudo e recarregar padrão |
+| bloco.py | Bloco de consulta: atalho simples e com formulário, rascunho recuperado após recarregar, copiar e limpar, desfazer |
+| gdocs.py | Google Docs (canvas) |
 | lib.py | Biblioteca: libera cópias antigas, contador, editar → ✏️, restaurar, esconder/mostrar, expansão de receita na página |
 
 ## Páginas de teste

@@ -933,3 +933,5 @@ document.head.appendChild(st);
 chrome.storage.onChanged.addListener((_, area) => { if (area === 'sync') load(); });
 setMode(false);
 load();
+
+$('bloco').onclick = () => chrome.runtime.sendMessage({ abrirBloco: true });
