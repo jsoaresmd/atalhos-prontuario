@@ -11,9 +11,15 @@ var AtalhosEngine = self.AtalhosEngine || (() => {
     };
     let out = str.replace(/\{time:\s*([^}]*)\}/g, (_, f) => f.trim().replace(/YYYY|DD|MM|HH|mm/g, (t) => map[t]));
     out = out.replace(/\{note\}[\s\S]*?\{endnote\}/g, '');
+    // negrito: {b}...{endb}. Campos de texto simples recebem sem marcação; editores ricos recebem em negrito.
+    const BOLD = /\{\/?(?:b|endb)\}/g;
+    const hasBold = /\{b\}/.test(out);
+    const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const html = hasBold ? esc(out.replace(/\{cursor\}/g, '')).replace(/\{b\}/g, '<b>').replace(/\{endb\}/g, '</b>').replace(/\n/g, '<br>') : null;
+    out = out.replace(BOLD, '');
     const ci = out.indexOf('{cursor}');
     out = out.replace(/\{cursor\}/g, '');
-    return { text: out, cursor: ci < 0 ? out.length : ci };
+    return { text: out, cursor: ci < 0 ? out.length : ci, html };
   }
 
   function parseArgs(raw) {

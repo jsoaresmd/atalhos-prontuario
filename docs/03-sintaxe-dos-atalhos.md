@@ -13,6 +13,7 @@ Parecida com a do Text Blaze. Comandos entre chaves, argumentos separados por `;
 | Data | `{time: DD/MM/YYYY}` | Data de hoje |
 | Cursor | `{cursor}` | Onde o cursor fica depois de inserir |
 | Nota | `{note}texto{endnote}` | Aparece só no formulário, não entra no texto |
+| Negrito | `{b}texto{endb}` | Negrito em editores ricos (IPM, Google Docs, Bloco de consulta); em campo de texto simples entra sem negrito |
 
 ## Opções de menu
 - `Rótulo => texto que entra`: o formulário mostra o rótulo, o prontuário recebe o texto.

@@ -7,6 +7,7 @@
 - Pastas: Rx Dor e inflamação 💊, Rx Infecções 🦠, Rx Respiratório e alergia 🫁, Rx Digestivo 🍽️, Rx Cardiovascular ❤️, Rx Endócrino e diabetes 🩸, Rx Saúde mental 🧠, Rx Neurologia ⚡, Rx Mulher e urologia 🌸, Rx Pele 🧴, Rx Olhos e ouvidos 👁️, Rx Vitaminas e outros 🧪.
 
 ## Formato de cada receita
+- 1ª linha envolvida em `{b}…{endb}` pelo gerador (negrito); 2ª linha (modo de usar) normal.
 Função `rx(atalho, categoria, nome, apresentação, outras_apresentações, dose, frequência, duração, quantidade, orientação, via)`.
 - Nome genérico; campo opcional "Nome comercial" entre parênteses (some se vazio).
 - Menu de apresentação (cp, cáps, sol oral, gotas…) com as alternativas.

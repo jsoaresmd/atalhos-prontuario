@@ -33,3 +33,4 @@
 - Ao instalar a versão da loja, desinstalar a cópia local (dados separados e risco de duplicação).
 - Usuário confirma versão instalada pelo manifest.json no endereço chrome-extension://…
 - Explicações para o Jairo: passos curtos, onde clicar.
+| 1.9.0 | Receitas com 1ª linha em negrito ({b}…{endb}); Bloco de consulta vira editor rico e copia com negrito |

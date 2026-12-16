@@ -226,7 +226,11 @@
     sel.removeAllRanges();
     sel.addRange(range);
     let ok = false;
-    try { ok = doc.execCommand('insertText', false, text); } catch (_) {}
+    if (r.html) {
+      const sx = suffix.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>').replace(/ /g, '&nbsp;');
+      try { ok = doc.execCommand('insertHTML', false, r.html + sx); } catch (_) {}
+    }
+    if (!ok) { try { ok = doc.execCommand('insertText', false, text); } catch (_) {} }
     if (!ok) {
       range.deleteContents();
       const node = doc.createTextNode(text);
@@ -346,6 +350,7 @@
     for (let i = 0; i < remove; i++) docsKey(t, 'Backspace', 8);
     const dt = new DataTransfer();
     dt.setData('text/plain', text);
+    if (r.html) dt.setData('text/html', r.html + suffix.replace(/&/g, '&amp;').replace(/</g, '&lt;'));
     t.dispatchEvent(new ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true, composed: true }));
     for (let i = 0; i < text.length - cursor; i++) docsKey(t, 'ArrowLeft', 37);
   }

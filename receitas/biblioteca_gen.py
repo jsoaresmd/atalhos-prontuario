@@ -348,6 +348,11 @@ conf2 = [(a, b) for a in sc + others for b in sc + others if a != b and b.starts
 print('novas', len(R), 'total', len(ALL), 'dup', dup, 'conflitos', conf2)
 for x in ALL:
     assert ';' not in re.sub(r'\{[^}]*\}', '', x['text']) or True
+# receitas: primeira linha (nome, apresentação, quantidade) em negrito; modo de usar normal
+for x in ALL:
+    if '{b}' not in x['text'] and '\n' in x['text']:
+        l1, rest = x['text'].split('\n', 1)
+        x['text'] = '{b}' + l1 + '{endb}\n' + rest
 lib = [{k: x[k] for k in ('shortcut', 'title', 'text', 'folder', 'icon')} for x in ATALHOS] + [{k: v for k, v in x.items() if k != 'review'} for x in ALL]
 print('biblioteca: atalhos', len(ATALHOS), '+ receitas', len(ALL), '=', len(lib))
 open('/home/claude/atalhos-prontuario/biblioteca.js', 'w').write('var ATALHOS_BIBLIOTECA = ' + json.dumps(lib, ensure_ascii=False) + ';\nself.ATALHOS_BIBLIOTECA = ATALHOS_BIBLIOTECA;\n')
